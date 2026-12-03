@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "bc06832be43cfc829dc5053f539a054e6b25937e8b27b72a58fd8dfe599f9aa3",
+    "found": true,
+    "malicious": 28,
+    "suspicious": 0,
+    "undetected": 36,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "a445ef547e4e13db3f58749d937c328ff4009a7dd5920840b551f6e93fa2ff62",
+    "found": true,
+    "malicious": 1,
+    "suspicious": 0,
+    "undetected": 65,
+    "label": "trojan.java",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "5307d2fca6c86a14c6d74998163dc85799c25d7550e289eab557f01b78945a3d",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "49532ab3a58608d62d7dd4893f5b2d8c7ae109a7b0d07348f090cd8dbdb8c4af",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "0016a46f8f928ef455d403f88ab9bcee45e96608003da593ac8cb1a379a57bf3",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "ffd7e155ac779e4df6652c807a49fb121a5d600de7ad0269bff249363175267a",
+    "found": true,
+    "malicious": 6,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "trojan.java/misc",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "66fb3e2470df070bb3fd74a6cd0b92b91f2beb6d072c45caf98ff30827f5cb99",
+    "found": true,
+    "malicious": 26,
+    "suspicious": 0,
+    "undetected": 35,
+    "label": "trojan.sload/aefw",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "1cb2bd7c740be8a383d4c06cb8584b4e72fcf8c6c18ded5ed9cae06ff20fad84",
+    "found": true,
+    "malicious": 31,
+    "suspicious": 0,
+    "undetected": 32,
+    "label": "downloader.mirai/downloade",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "a3455cd5821bb9882b5995fa5a7a820ba7261e06fdb57a354f27c925ca74fff2",
+    "found": true,
+    "malicious": 21,
+    "suspicious": 0,
+    "undetected": 43,
+    "label": "downloader.downloade/multiverze",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "b5e8d8df54057e77c8c616e9e4738a891862c6e89fb2fbb6637bde4c0a0492e1",
+    "found": true,
+    "malicious": 21,
+    "suspicious": 0,
+    "undetected": 42,
+    "label": "downloader.downloade/multiverze",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "e2443122820c3287f7542aa0dddcb3738d0e3af902c26ca2486c3b201b0529fa",
+    "found": true,
+    "malicious": 21,
+    "suspicious": 0,
+    "undetected": 42,
+    "label": "downloader.downloade/multiverze",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "a08e2572d93337c37f85844780b84a7f27651be21c529f3c14628743f17a0600",
+    "found": true,
+    "malicious": 21,
+    "suspicious": 0,
+    "undetected": 43,
+    "label": "downloader.downloade/multiverze",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "09f48e59ca0e0a2d0e35a54d3457f90bfdaa3978bda19b00f05760a0b090de1b",
+    "found": true,
+    "malicious": 36,
+    "suspicious": 0,
+    "undetected": 18,
+    "label": "trojan.vshell/downloade",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "fe28884cb78a6d4da7e8c07fadd8012e1eae250e3a455f6f641224348fd54e85",
+    "found": true,
+    "malicious": 32,
+    "suspicious": 0,
+    "undetected": 22,
+    "label": "trojan.vshell/downloade",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "1af2a9e10ee2bbd0df156d15eed50462c53cf9e4928a9e6f2973b1b754a1fe4a",
+    "found": true,
+    "malicious": 29,
+    "suspicious": 0,
+    "undetected": 35,
+    "label": "trojan.gafgyt/mirai",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "fce8d93216b0a547a7e01576a3ca7f8b2121679feac5b1b69512ca5437fb4791",
+    "found": true,
+    "malicious": 24,
+    "suspicious": 0,
+    "undetected": 40,
+    "label": "trojan.gafgyt/mirai",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "861f2ec2571f2e6d917a29f4f5ca86fbc0aee7fca280f497163bc3b5debfbd52",
+    "found": true,
+    "malicious": 11,
+    "suspicious": 0,
+    "undetected": 51,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "301af1fe467c2796079df6d177b21e6d4e3b8caca7e2e2f503f0adb580dc4539",
+    "found": true,
+    "malicious": 20,
+    "suspicious": 0,
+    "undetected": 44,
+    "label": "downloader.downloade/agent5",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "1a5034162ae8ea62c62b882c784a2a568d9a2a45de2060d33491bae7527b7524",
+    "found": true,
+    "malicious": 23,
+    "suspicious": 0,
+    "undetected": 41,
+    "label": "trojan.downloade/fcsm",
+    "threatfox_malware": "SNOWLIGHT"
+  },
+  {
+    "hash": "4f8d9fb71711e1f074875c4f62592d53bacf90c525ac1e6abf6379ed0eb77ee5",
+    "found": true,
+    "malicious": 23,
+    "suspicious": 0,
+    "undetected": 41,
+    "label": "trojan.downloade/fcsm",
+    "threatfox_malware": "SNOWLIGHT"
+  }
+]
