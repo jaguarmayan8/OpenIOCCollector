@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-05T13:33:25+00:00",
+  "run_label": "2026-12-05 13:33",
+  "feeds": [
+    {
+      "name": "ssl_blacklist.csv",
+      "ok": true,
+      "detail": "840.1 KB | ~11413 entries",
+      "iocs": 11413
+    },
+    {
+      "name": "feodo_tracker.txt",
+      "ok": false,
+      "detail": "Empty (0.6 KB) - this may be expected",
+      "iocs": 0
+    },
+    {
+      "name": "top_malicious.txt",
+      "ok": true,
+      "detail": "2848.2 KB | ~182153 entries",
+      "iocs": 182153
+    },
+    {
+      "name": "urlhaus.csv",
+      "ok": true,
+      "detail": "7918.9 KB | ~36197 entries",
+      "iocs": 36197
+    },
+    {
+      "name": "threatfox_recent.json",
+      "ok": true,
+      "detail": "13400.8 KB | ~17145 entries",
+      "iocs": 17145
+    },
+    {
+      "name": "malwarebazaar_recent.json",
+      "ok": true,
+      "detail": "137.8 KB | ~100 entries",
+      "iocs": 100
+    }
+  ],
+  "feeds_with_data": 5,
+  "feeds_total": 6,
+  "raw_entries": 247008
+}
