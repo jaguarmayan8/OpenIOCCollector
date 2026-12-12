@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "fd94994d05908964c7a25e24f8abd6376cd53e671d484b3a30dcc5a574c80119",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "e70958600224e7441232054438c5e34e70b8e70a934b80eec7c8abd965e443f9",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "de78c80679be953d98685dfbfdc4314b17e1d0c15c9af8a60dc72095732805a7",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "dac9a6f736cce4363b1aba769e73cb9dc86caf2b400145b9df3eb814752dcf0f",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "cb3ce8f1b75d6ac036391c16e0f97c338085d1915b17bab43d7e9a9449bdd68a",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "ae6455d1d0d4f15abfad74ae9a16b2a458b5fc91c1ce59548c9ec6a4a216b004",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "a8c7b389ccc7b9964bf5b7ec55799bda95d86ae2b1538615f742081de45e2b3c",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "a3e6f11e4468cd1609884ddd772d72a8b6f84848d6537af0f704b87a29d640be",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "9f4dfeb5d472a04026346650235dc938e328895e18744d6897fc81ed77ec2995",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "8885899a1573b17d9193b42f6a2949dac854c8877df685d724fa223ff3f8bccb",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "790e355f08d0f9124bf67f3764c43a1c1da82ed9f3d31d9df919c5dcc1af49fe",
+    "found": true,
+    "malicious": 4,
+    "suspicious": 0,
+    "undetected": 60,
+    "label": "trojan.java/rqil",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "70026de2f282b5f0589041dfd16b98aaa0ed1566747c060791962b2b354b3093",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "6ce2bb114b7c4827e804d1425393d41a44fbcc3918069362e114311745a07d5a",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "6b5fe8d6fceb42b2e849cc5665af6deb5bcc3cec0aa26dfa2625fd18ce1e05fa",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "68bd09f815d02c44121a9c9c050dab6814ae504bda9ca8a000ae0c01a1d2d1f0",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "5d372a1c149934074b6ff13804c4dbd78025ef658420bd8dea292eaf1ce78995",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "5ba27ef9ca595d55a86d696b9d7f45a85c0cec22cb57a8e32f3a7620c49a2182",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "4c521bd8945d8baa5058e3f31fede511bd12e3a0b1422fcb008bfebd915dbf81",
+    "found": true,
+    "malicious": 13,
+    "suspicious": 0,
+    "undetected": 52,
+    "label": "trojan.java/lqil",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "44b8923eaf53ebfdd5a7756d86dd87944cdaf19b87e2daf99bf69d90e6fb3061",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "450979743045b5dae54238121a394ffadd02a59805285bcfb1cb53e1a884333a",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  }
+]
