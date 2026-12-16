@@ -95,8 +95,9 @@ class Scoring(unittest.TestCase):
         rec = {"score": 85, "tier": "high", "exp": date(2027, 1, 15),
                "sources": {"ipsum": 20, "threatfox": 75}}
         line = ip_tiers.tier_line("5.5.5.5", rec)
-        self.assertEqual(
-            line, "5.5.5.5:threatfox:75|ipsum:20|score-85,tier-high,ttl-30,exp-2027-01-15")
+        self.assertEqual(line, "5.5.5.5:threatfox:75|ipsum:20|score-85,tier-high,ttl-30")
+        self.assertTrue(ip_tiers.tier_line("5.5.5.5", rec, with_expiry=True)
+                        .endswith(",ttl-30,exp-2027-01-15"))
         value, tag = ioc_extract.parse_tagged(line)
         self.assertEqual(value, "5.5.5.5")
         self.assertTrue(tag.startswith("threatfox:75|"))
@@ -141,6 +142,13 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(summary["dropped"], {"non_public": 1})
         self.assertEqual(lines(self.out / "ip-sources" / "feodo.txt"), ["9.9.9.4:feodo:90"])
         self.assertIn("9.9.9.4:ipsum:20", lines(self.out / "ip-sources" / "ipsum.txt"))
+
+    def test_steady_feed_leaves_tier_files_unchanged(self):
+        self.run_tiers("2026-12-16", "--ipsum", str(self.ipsum), "--feodo", str(self.feodo))
+        day1 = {t: lines(self.out / ("malicious-ips-%s.txt" % t)) for t in ("high", "medium")}
+        self.run_tiers("2026-12-17", "--ipsum", str(self.ipsum), "--feodo", str(self.feodo))
+        day2 = {t: lines(self.out / ("malicious-ips-%s.txt" % t)) for t in ("high", "medium")}
+        self.assertEqual(day1, day2)
 
     def test_low_tier_has_no_metadata_by_default(self):
         self.ipsum.write_text("9.9.9.4\t1\n", encoding="utf-8")

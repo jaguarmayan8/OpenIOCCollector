@@ -56,6 +56,11 @@ LOG_FILE="$PWD/cron.log"
   # on any run after 18:00 CST
   git add Output/ malicious-ips.txt malicious-domains.txt malicious-hashes.txt \
           docs/index.html checksums.sha256
+  # IP tiers (ip_tiers.py): commit the TTL state and the tier files.
+  for f in state/ip_state.tsv ip-sources ip_tiers_summary.json \
+           malicious-ips-high.txt malicious-ips-medium.txt malicious-ips-low.txt; do
+    if [ -e "$f" ]; then git add "$f"; fi
+  done
   if git diff --cached --quiet; then
     echo "$(date) - No new files to push"
   else

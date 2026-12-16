@@ -46,45 +46,25 @@ Each (IP, source) pair expires on its own timer. If a feed is down for a day,
 its IPs age out instead of disappearing. All cut-offs are constants at the top
 of the script, and `--high`, `--medium` and `--bonus` override them.
 
-## build_lists.sh
+## Pipeline wiring (already done)
 
-Add this after the "Normalising lists" loop and before the sanity check:
+The wiring patch has made these changes. They're listed here for reference:
 
-```bash
-echo "=== IP tiers (per-source split, confidence, TTL) ==="
-python3 ip_tiers.py \
-  --ipsum     "$LATEST_DIR/top_malicious.txt" \
-  --feodo     "$LATEST_DIR/feodo_tracker.txt" \
-  --urlhaus   "$LATEST_DIR/urlhaus.csv" \
-  ${TF:+--threatfox "$TF"} \
-  --allow infra_allow.txt \
-  --state state/ip_state.tsv \
-  --out-dir .
-```
+- `build_lists.sh` runs `ip_tiers.py` after the "Normalising lists" step. If
+  the script fails, the previous tier files are kept and the existing lists
+  still publish.
+- The staleness guard now checks `malicious-ips-high.txt` with the same rules
+  as the other lists: at least 10 entries, and no drop below 50% of the
+  previous count.
+- `checksums.sha256` now includes `malicious-ips-high.txt`.
+- `collector.yml`, `run_and_push.sh` and `gitpush.sh` now commit
+  `state/ip_state.tsv`, `ip-sources/`, `ip_tiers_summary.json` and the three
+  tier files.
 
-A missing or empty feed is skipped. It never stops the build.
-
-Add the high tier to the guard and to the checksums:
-
-```bash
-check_list "malicious-ips-high" malicious-ips-high.txt
-...
-sha256sum malicious-ips.txt malicious-ips-high.txt malicious-domains.txt malicious-hashes.txt > checksums.sha256
-```
-
-## Commit the state
-
-The Actions runner starts empty on every run, so `state/ip_state.tsv` has to be
-committed. Without it, TTL can't carry anything over. In
-`.github/workflows/collector.yml`, `run_and_push.sh` and `gitpush.sh`, add:
-
-```bash
-git add state/ip_state.tsv malicious-ips-high.txt malicious-ips-medium.txt malicious-ips-low.txt ip-sources/
-```
-
-The state file is about 5 MB. A sighting that repeats today is stored as `-`,
-which means "the run date in the header". When the feed stays the same, the
-daily diff is one header line, so the repo grows only by real churn.
+The state file has to be committed because the Actions runner starts empty on
+every run. Without it, no TTL carries over. A sighting that repeats today is
+stored as `-`, meaning "the run date in the header". When the feeds don't
+change, the daily diff is one header line.
 
 ## Wazuh manager
 
@@ -113,10 +93,14 @@ for it.
 ## Format
 
 ```
-1.2.3.4:threatfox:100|ipsum:80|score-100,tier-high,ttl-30,exp-2027-01-15
+1.2.3.4:threatfox:100|ipsum:80|score-100,tier-high,ttl-30
 ```
 
 Wazuh matches on the key only. `lookup.js` and `parse_tagged()` both still read
 `threatfox:100` as the strongest source, and the tests check this. Don't run
 `ioc_extract.py merge` over the tier files. `merge` would treat the metadata
 segment as another source.
+
+No expiry date is written by default. It moves forward every time an IP is seen
+again, which would rewrite the whole medium file (about 1 MB) every night. Use
+`--with-expiry` to add `,exp-YYYY-MM-DD` to each line.

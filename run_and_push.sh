@@ -41,6 +41,11 @@ GH_TOKEN="${GH_TOKEN:-${GITHUB_TOKEN:-}}" bash publish_raw.sh || true
 echo "=== Committing and pushing to GitHub ==="
 # .gitignore keeps the raw dumps out even though this adds the whole folder.
 git add Output/ malicious-ips.txt malicious-domains.txt malicious-hashes.txt docs/index.html checksums.sha256
+# IP tiers (ip_tiers.py): commit the TTL state and the tier files.
+for f in state/ip_state.tsv ip-sources ip_tiers_summary.json \
+         malicious-ips-high.txt malicious-ips-medium.txt malicious-ips-low.txt; do
+  if [ -e "$f" ]; then git add "$f"; fi
+done
 git commit -m "Daily IOC update $(date +%Y-%m-%d)" || echo "No changes to commit"
 git push || {
   echo "=== push rejected - rebasing on origin/main ==="

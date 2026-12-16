@@ -27,7 +27,10 @@ Outputs (in --out-dir)
 Each tier line keeps the existing `key:source:conf|source:conf` provenance and
 appends one metadata segment, for example:
 
-    1.2.3.4:threatfox:100|ipsum:80|score-100,tier-high,ttl-30,exp-2027-01-15
+    1.2.3.4:threatfox:100|ipsum:80|score-100,tier-high,ttl-30
+
+(`--with-expiry` adds `,exp-YYYY-MM-DD`; off by default because it changes
+every day an IP is re-seen, so the whole file would diff nightly.)
 
 The metadata segment has no `:digits` tail, so lookup.js and
 ioc_extract.parse_tagged() still read the strongest source correctly, and Wazuh
@@ -207,7 +210,19 @@ def read_urlhaus_ips(path):
 
 
 def nonempty(path):
-    return bool(path) and Path(path).exists() and Path(path).stat().st_size > 0
+    """True for a readable, non-empty feed. A path that was GIVEN but is
+    missing or empty is reported, so a wrong --ipsum path (or an empty $D in
+    the shell) is not mistaken for "every feed was quiet"."""
+    if not path:
+        return False
+    p = Path(path)
+    if not p.exists():
+        print("[!] feed not found, skipped: %s" % path, file=sys.stderr)
+        return False
+    if p.stat().st_size == 0:
+        print("[!] feed is empty, skipped: %s" % path, file=sys.stderr)
+        return False
+    return True
 
 
 # --------------------------------------------------------------------------
@@ -295,16 +310,19 @@ def score_ips(state, today, high=HIGH, medium=MEDIUM, bonus=CORROBORATION_BONUS)
     return out, len(dead)
 
 
-def tier_line(ip, rec, with_meta=True):
+def tier_line(ip, rec, with_meta=True, with_expiry=False):
     prov = "|".join(
         "%s:%d" % (s, c)
         for s, c in sorted(rec["sources"].items(), key=lambda kv: (-kv[1], kv[0]))
     )
     if not with_meta:
         return "%s:%s" % (ip, prov)
-    meta = "score-%d,tier-%s,ttl-%d,exp-%s" % (
-        rec["score"], rec["tier"], TTL_DAYS[rec["tier"]], rec["exp"].isoformat()
-    )
+    # No expiry date by default: it moves forward every day an IP is re-seen,
+    # which would rewrite every line of the medium file (~1 MB) every night.
+    # Score, tier and TTL change only when the evidence changes.
+    meta = "score-%d,tier-%s,ttl-%d" % (rec["score"], rec["tier"], TTL_DAYS[rec["tier"]])
+    if with_expiry:
+        meta += ",exp-%s" % rec["exp"].isoformat()
     return "%s:%s|%s" % (ip, prov, meta)
 
 
@@ -366,7 +384,7 @@ def run(args):
     # build guard in build_lists.sh then decides whether to publish it.
     by_tier = defaultdict(list)
     for ip, rec in live.items():
-        by_tier[rec["tier"]].append(tier_line(ip, rec, rec["tier"] in meta_tiers))
+        by_tier[rec["tier"]].append(tier_line(ip, rec, rec["tier"] in meta_tiers, args.with_expiry))
     counts = {}
     for t in TIERS:
         counts[t] = ix.write_cdb_lines(
@@ -374,6 +392,8 @@ def run(args):
             preserve_on_empty=(t == "high" and not feeds),
         )
 
+    if not feeds:
+        print("[!] no feed could be read - check the paths above", file=sys.stderr)
     if not args.dry_run:
         save_state(args.state, state, today.isoformat())
 
@@ -418,6 +438,8 @@ def main(argv=None):
     p.add_argument("--meta-tiers", default="high,medium",
                    help="tiers whose lines carry the score/ttl/exp segment; the low "
                         "tier is ~130k lines, so metadata there costs ~5 MB a day")
+    p.add_argument("--with-expiry", action="store_true",
+                   help="append exp-YYYY-MM-DD to each line (rewrites lines daily)")
     p.add_argument("--dry-run", action="store_true", help="do not write the state file")
     args = p.parse_args(argv)
     if args.medium >= args.high:
