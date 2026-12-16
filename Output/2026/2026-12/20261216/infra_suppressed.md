@@ -1,6 +1,6 @@
 # Shared-infrastructure domains suppressed from the CDB list
 
-116950 URL(s) across 78 host(s) - 97.4% of 120068 rows with a host.
+120524 URL(s) across 81 host(s) - 97.4% of 123709 rows with a host.
 
 These are platform domains, not payload domains. Blocking them would
 match the platform instead of the malware. The full URLs are preserved
@@ -8,11 +8,11 @@ in the day's release asset (`iocs-<date>`).
 
 | Host | URLs | Matched rule | Sample URL |
 | --- | --- | --- | --- |
-| `raw.githubusercontent.com` | 111494 | `platform:githubusercontent.com` | https://raw.githubusercontent.com/Usama1909/ARIA_V1_terminal/refs/heads/main/historical_data/public/fonts/fa-solid-900.woff2 |
-| `github.com` | 4843 | `platform:github.com` | https://github.com/DugongWonder/Telegram-Fix/releases/download/Telegram-Fix/TgWsProxy_windows_arm64.exe |
-| `www.dropbox.com` | 122 | `platform:dropbox.com` | https://www.dropbox.com/scl/fi/meaxydts46rseogz0dean/UnoBattles-Setup-1.0.0.exe?rlkey=ec7ldj8hh9s473g3cuc8o3hm0&st=ab7givo0&dl=1 |
-| `cdn.discordapp.com` | 100 | `platform:discordapp.com` | https://cdn.discordapp.com/attachments/1581776214539108473/1581777008566730875/n7q560i0.exe?ex=6b2100e2&is=6b1faf62&hm=0dbeee23ae84e1f4f68a6c925d558ef7b8ff64a08184d7bbb694e121b657a301& |
-| `gitlab.com` | 96 | `platform:gitlab.com` | https://gitlab.com/api/v4/projects/noo-group1350250%2FNOO-project/packages/generic/PDF-DS-MASTER/latest/PDF-Invoice-Reader.apk |
+| `raw.githubusercontent.com` | 115051 | `platform:githubusercontent.com` | https://raw.githubusercontent.com/RajDonga09/aws_s3/refs/heads/main/lib/public/fonts/fa-solid-700.ttf |
+| `github.com` | 4856 | `platform:github.com` | https://github.com/test-organization-sheryians/client/releases/download/v1.0.0/client-x64-Windows-MSVC.exe |
+| `www.dropbox.com` | 122 | `platform:dropbox.com` | https://www.dropbox.com/scl/fi/fonzsph5ck6wpzsl6knfb/build1.exe?rlkey=vz44mda2ee5onemfxfqrrtnri&st=4b7mrb5q&dl=1 |
+| `cdn.discordapp.com` | 100 | `platform:discordapp.com` | https://cdn.discordapp.com/attachments/1576038460299550770/1582569658232610836/Latest_New_Version.zip |
+| `gitlab.com` | 97 | `platform:gitlab.com` | https://gitlab.com/Deadmemoriess/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more/-/raw/main/eft_hack.zip |
 | `drive.google.com` | 96 | `platform:drive.google.com` | https://drive.google.com/uc?export=download&id=1Q3TGAz3pg7DNQ_5hjAD2mlhUQd7zkIDn |
 | `release-assets.githubusercontent.com` | 81 | `platform:githubusercontent.com` | https://release-assets.githubusercontent.com/github-production-release-asset/1487150286/70745acb-3875-4d0a-9524-a40f204287ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-07T15%3A29%3A57Z&rscd=attachment%3B+filename%3DInstaller-x64-v1.3.7.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-07T14%3A29%3A41Z&ske=2026-12-07T15%3A29%3A57Z&sks=b&skv=2018-11-09&sig=4jIHdjYE%2FbodUpeIdh5HOuhir%2FKi8JZk2KgvElZdxzI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjY1NTkyMiwibmJmIjoxNzk2NjU0MTIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kCAob_LYsCpBPI2qNIUtBORUi6HC17BEMDRPtRoqGh8&response-content-disposition=attachment%3B%20filename%3DInstaller-x64-v1.3.7.zip&response-content-type=application%2Foctet-stream |
 | `files.catbox.moe` | 15 | `platform:catbox.moe` | https://files.catbox.moe/qa213k.sh |
@@ -27,6 +27,9 @@ in the day's release asset (`iocs-<date>`).
 | `min-responsibilities-characterization-grateful.trycloudflare.com` | 2 | `platform:trycloudflare.com` | https://min-responsibilities-characterization-grateful.trycloudflare.com/get/alore |
 | `storage.googleapis.com` | 2 | `platform:storage.googleapis.com` | https://storage.googleapis.com/gts-files-2026/3fea1f0b-c532-4ccf-82f0-3f6b8c625b75/Mirwell_Express_Load314752.html |
 | `download2294.mediafire.com` | 2 | `platform:mediafire.com` | https://download2294.mediafire.com/0ab4bsnyxzgg2nRmyikP8J3Wl8PPU8aaEDLhj2Q4qhhjzv_yvrRwiKtCl35vtnGU38mI00Rqa8TpvQeDIRlf9DURPhsHc3SRCaH_CCutmIgL5vBGCfelxATCaXZ9hkarl3OELYGYgyBxhyblqOD-q5fz5huxEDLgJkL5PJIl2xE/krd5eej1cse8u89/CrimsonMods.zip |
+| `lieae2h63yte59.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://lieae2h63yte59.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
+| `2norn6o7s288t.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://2norn6o7s288t.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
+| `fzsapvpslhme8j.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://fzsapvpslhme8j.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
 | `ucab1a5047e325e6d50d0033f157.dl.dropboxusercontent.com` | 1 | `platform:dropboxusercontent.com` | https://ucab1a5047e325e6d50d0033f157.dl.dropboxusercontent.com/cd/0/get/DN2KXYXNTFcOhz4XXA5QQkixb1TIDmwQCL82TT-7C69UWZHCqCJqz_iYqB7ngTG5764sbSv6epl3t46Ap6yeV3hSXNDKwdTZbKj_3yNbvreM2enp74YbIByaHiS5t3jPz1FKKa_Fwv6hmNYobDEsZOri/file?dl=1 |
 | `yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk |
 | `download1475.mediafire.com` | 1 | `platform:mediafire.com` | https://download1475.mediafire.com/p6rwk1a3tpbgR4Lk9ZikzAY2WJsFMwzNI4EBFBi1dEuNHjqIEXK9hSbLOHHM5NOiugir8Hw5ci3HZlOPxhe1PU5w-0EJya58qhrFwSMFSLH-vbITpalyP8XMArCSP_ukA65MzgBmabBIaEZ-kfFDUkbl6KgUVrpiZwSrQcmvWj_SvPtQHw/for2hlcs6qffhx5/2026-12_Saldo6AV6KP_Trans-77769703-Grupo4924.zip |
@@ -55,8 +58,5 @@ in the day's release asset (`iocs-<date>`).
 | `treasurer-dietary-designed-conversation.trycloudflare.com` | 1 | `platform:trycloudflare.com` | https://treasurer-dietary-designed-conversation.trycloudflare.com/document.vbs |
 | `download1076.mediafire.com` | 1 | `platform:mediafire.com` | https://download1076.mediafire.com/w2hjvqsuashgKSUld2SzBM1rhFE3LYjDkLevFBh_lSBtg01jCCfIm9eQNuLPNnloIsJUUYiqSmmuQwtIfJVeVtaalrCVTNzdfbMP4eTQ0vWHa6Hpt4O0Y_7VsCMC9_2LnB8cMtZ-JbT13dJcTbcf4NyubWEyvxERccEOrrXtfOs/zadax2eyjxf2bhv/Loader+v2.6.zip |
 | `store-eu-par-12.gofile.io` | 1 | `platform:gofile.io` | https://store-eu-par-12.gofile.io/download/direct/49e114aa-113e-407d-9ec6-a8e7921a2783/bazingaX.zip |
-| `gofile.io` | 1 | `platform:gofile.io` | https://gofile.io/d/iWRORMoY |
-| `uc08e9e1856d82fb2244810e9463.dl.dropboxusercontent.com` | 1 | `platform:dropboxusercontent.com` | https://uc08e9e1856d82fb2244810e9463.dl.dropboxusercontent.com/cd/0/get/DM0KzMCrrBGrDXf7zy1lue_58qqvcdsPpR-r1ezyPGKtyhZqbwi6iWdRRdj9qMsB5pU9t0fBy3Q5cIc9ADsV0iFMhYrhRQBRsV1G1XPNozbEhxkQ7s9MF9KiwlfPeXFtaC-q4-juCZEx2zbDLQTNX0y0/file?dl=1 |
-| `uc24a3d9c0cffaa8602509336616.dl.dropboxusercontent.com` | 1 | `platform:dropboxusercontent.com` | https://uc24a3d9c0cffaa8602509336616.dl.dropboxusercontent.com/cd/0/get/DM3cLpQQx07-lf0EvNXnUoFf54BV3ufL0utIHlUOC1I24A9XpFkHqu9OC9pI--nesTGcHy89VrjIP2zGQbAevXm7JI03UxyL_r1lQ3i7gKs6sqSjFzwMZGCfzTm3JTTf998Kx6kNMcRj_6kBeWu15BlE/file?dl=1 |
 
-_...and 28 more hosts._
+_...and 31 more hosts._

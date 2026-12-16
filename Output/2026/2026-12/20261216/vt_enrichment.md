@@ -1,26 +1,26 @@
-# VirusTotal Enrichment - 2026-12-16 00:47
+# VirusTotal Enrichment - 2026-12-16 15:39
 
 Sample size: 20 hashes from ThreatFox
 
 | Hash | Found | Malicious | Suspicious | VT label | ThreatFox malware |
 | --- | --- | --- | --- | --- | --- |
-| `373917b83403404c41cee68eea55e5d75c98a6b5036d47b5071eb02b0a144cb2` | False | 0 | 0 |  | Unknown malware |
-| `3677175d35633635a05746a5e4decb8de6b998d5f7b26151f680381befaacf11` | False | 0 | 0 |  | Unknown malware |
-| `363eab7b4ac31fdb3bf2aabdbee4dabe42f6ef6ccc9c3a5b7d8c7627c48a2656` | False | 0 | 0 |  | Unknown malware |
-| `35fccd14b60f78f3f5af1a90ca0a18df35eaaf639cc7fb5afa9873ebb9cda4e4` | False | 0 | 0 |  | Unknown malware |
-| `0416f967c03fa90de9f14f6db9d2f8c403772b378798903409001b2093957cfb` | False | 0 | 0 |  | Unknown malware |
-| `62f9d70494fab0d2087ddcf0219b02b86c8441dc32e9ba37873612b3794d1fd8` | True | 25 | 0 | trojan.mirai/usblld26 | Unknown Loader |
-| `60b429f8d1704bf6599cee1f930dd80976f468a74a98141eac7b20b965853a6c` | True | 20 | 0 | trojan.multiverze/xgfabhtuivb | Unknown Loader |
-| `201c0f71229fc490be06d8658eb221bbe82c11a12bbcc670f247ae9e78284a68` | False | 0 | 0 |  | Unknown malware |
-| `167ccf70dab320684c70a50eac862d787e29ffd71cd8ff496f56acfdfbb3ab14` | False | 0 | 0 |  | Unknown malware |
-| `133b3a711852b77698139a84735b72510b7d409dd0bc6acee6df4aa1d5f9a4eb` | False | 0 | 0 |  | Unknown malware |
-| `0cff24b183b91cc035978db0b846a76a8e61556ffa4dcb2ed3d86b3c3d258dc9` | False | 0 | 0 |  | Unknown malware |
-| `06a83077b1f3128cde21c7cad311e74e9de8b060ca07ab59a4375df5fa0a788a` | False | 0 | 0 |  | Unknown malware |
-| `35806a01ec43e91dd3794daf2b4378426df04d9f75d64186fb5a93e23882143a` | False | 0 | 0 |  | Unknown malware |
-| `350a4202542ca63963ddd0ab7c1e9fbe177d41ad05eac1ee367491f59cf80c1c` | False | 0 | 0 |  | Unknown malware |
-| `342a5562bd7a0bcc0b55851d8d83784e39b3eeb06c71525c9073bf85608fd1de` | False | 0 | 0 |  | Unknown malware |
-| `33d19208ddd43ce6a9d1ec50e2cd4ee899e70a3c2c04e48ff6bc7088309cf42c` | False | 0 | 0 |  | Unknown malware |
-| `329b038bca863b03948a0c5e802c4063b954b4324e37ff82d82f5af6ea96fcaf` | False | 0 | 0 |  | Unknown malware |
-| `3260f00fa3e8522955a8add9ce4547c9a824acd4f78392bf1286c96ec53a5c03` | False | 0 | 0 |  | Unknown malware |
-| `30f4c2dc57d288abc9f5fcee1a8dc30de60ad0de7fcbe3351c9d08d9928fdd68` | False | 0 | 0 |  | Unknown malware |
-| `30530e6763627db2cb8f8fdb09104fdf339782eba41ae9168e63c266ff203ff5` | False | 0 | 0 |  | Unknown malware |
+| `445906627dd768de830a5ed73995f2b62c039ae3705ee031b3aa0f4ccfea0a80` | False | 0 | 0 |  | Unknown malware |
+| `40dd9cbdeae7f03a0da75015a0753ae72ae1c2c55bbe9244478400d7e9fe83da` | False | 0 | 0 |  | Unknown malware |
+| `ab80d18a50eb67ea47c133aaf178a014bb7075832bd14ac8afa31b916a217f8d` | True | 1 | 0 |  | Unknown malware |
+| `2a23db4e3bd3f5cfd0a91b918be3777fc4a73c3e050021d68f2fd4272315f4bb` | True | 2 | 0 | trojan. | Unknown malware |
+| `3ab05899ac60230700270a48754cfdf9886d09fca81cf4ecbc53f1b4988f0fcb` | False | 0 | 0 |  | Unknown malware |
+| `33f33122fb0965dc164af4db839ca97413126869040b2321e8941a82ffcd5b4a` | False | 0 | 0 |  | Unknown malware |
+| `48f07652abed27f76fa4c1217f7b8ec4e60ae04e3d183a4bf03b583449197c31` | True | 11 | 0 | trojan.linkdoor/vo1d | vo1d |
+| `a86bcde9d95f1eb5343b323e1443b6dd2288936b26550fc18788f57431983f3c` | True | 55 | 0 | trojan.asyncrat/msil | AsyncRAT |
+| `46b580ad8e4db85514e4c7ddc04a9b7b0dfc40005a9a030f6ecd4315f51eb1a2` | False | 0 | 0 |  | Unknown malware |
+| `3bdb77c4718a9450aef5187d1644250dabc9066e70972755d1ab723a37ec44c2` | False | 0 | 0 |  | Unknown malware |
+| `3bce15df9caa4cb2aca7d3f10908a339c9530e565756a57d28d1d15025728434` | False | 0 | 0 |  | Unknown malware |
+| `3757baa9e1d22d0b180b0041e382ef4f9cd6102590918580ede0b3d36b87cb1e` | False | 0 | 0 |  | Unknown malware |
+| `361d9a555ec9707ce02bc71e59c2deb7ca05a2a92176ea0e0ebc688d38c143dd` | False | 0 | 0 |  | Unknown malware |
+| `305c26e808105cefc942c705577b29d7034c8ade0d5d9e7775bcd915ea516142` | False | 0 | 0 |  | Unknown malware |
+| `2d862bb3c28671856664db24dd60eaa690cd5f29eb41873fb0c77c43f3ce1f87` | False | 0 | 0 |  | Unknown malware |
+| `2a26df962f0c29e03d3745d88c09f619041b709d84898d92f7a168d20752951c` | False | 0 | 0 |  | Unknown malware |
+| `2577844c51b88e675b16e724f38ecf196882408f1ff75611550be2491bc86712` | False | 0 | 0 |  | Unknown malware |
+| `20c7739796423b65387a2a27fb84e94ece860ff74233d5012c66c25884bf7099` | False | 0 | 0 |  | Unknown malware |
+| `1e76f0a5e05235a8ae07cb73df6b005ef0728116f1110b3d122da730e18ea862` | False | 0 | 0 |  | Unknown malware |
+| `0a2f491f21b0e055f2d6ed6ccc49bd1922abdc85d9f2dd4e16870d98b8115252` | False | 0 | 0 |  | Unknown malware |

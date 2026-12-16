@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T00:35:27+00:00",
-  "run_label": "2026-12-16 00:35",
+  "generated_at": "2026-12-16T15:31:12+00:00",
+  "run_label": "2026-12-16 15:31",
   "feeds": [
     {
       "name": "ssl_blacklist.csv",
-      "ok": false,
-      "detail": "Error - HTTPSConnectionPool(host='sslbl.abuse.ch', port=443): Max retries exceeded with url: /blacklist/sslblacklist.csv (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='sslbl.abuse.ch', port=443): Read timed out. (read timeout=45)\"))",
-      "iocs": 0
+      "ok": true,
+      "detail": "840.1 KB | ~11413 entries",
+      "iocs": 11413
     },
     {
       "name": "feodo_tracker.txt",
@@ -18,29 +18,29 @@
     {
       "name": "top_malicious.txt",
       "ok": true,
-      "detail": "2416.4 KB | ~152376 entries",
-      "iocs": 152376
+      "detail": "2384.7 KB | ~150244 entries",
+      "iocs": 150244
     },
     {
       "name": "urlhaus.csv",
       "ok": true,
-      "detail": "35502.7 KB | ~141571 entries",
-      "iocs": 141571
+      "detail": "36612.3 KB | ~146103 entries",
+      "iocs": 146103
     },
     {
       "name": "threatfox_recent.json",
       "ok": true,
-      "detail": "11731.3 KB | ~15007 entries",
-      "iocs": 15007
+      "detail": "11324.8 KB | ~14503 entries",
+      "iocs": 14503
     },
     {
       "name": "malwarebazaar_recent.json",
       "ok": true,
-      "detail": "133.0 KB | ~100 entries",
+      "detail": "151.8 KB | ~100 entries",
       "iocs": 100
     }
   ],
-  "feeds_with_data": 4,
+  "feeds_with_data": 5,
   "feeds_total": 6,
-  "raw_entries": 309054
+  "raw_entries": 322363
 }
