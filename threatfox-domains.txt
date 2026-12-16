@@ -154,7 +154,6 @@
 16e9d550.marknicholsoninc.com:threatfox:90
 179.43.175.22.nip.io:threatfox:100
 17f04aa6.goldkeybenefits.com:threatfox:90
-195.178.110.200.sslip.io:threatfox:90
 1buhxttb.limelightcomedy.com:threatfox:100
 1ee748fa.marshalassociates.com:threatfox:90
 1khjl1bx.angieeverhart.com:threatfox:100
@@ -168,12 +167,11 @@
 264108.xyz:threatfox:100
 2c.jcynl.xyz:threatfox:80
 2chao6hx.poetimelessjewelcalculator.com:threatfox:100
-2cliksads.rf.gd:threatfox:90
 2e08aa07.iqcentre.org:threatfox:90
 2e589580.juaraasiamacau.com:threatfox:90
+2esolucoes.com.br:threatfox:90
 2fjw5xr3.divaboutiquesulmona.com:threatfox:100
 2nodsi9i.martiniluciano.com:threatfox:100
-2xf5lfe6.interiorglaze.co.uk:threatfox:100
 2xx2.org:threatfox:75
 3266666.xyz:threatfox:100
 32win.app:threatfox:75
@@ -208,6 +206,7 @@
 57uu88.net:threatfox:75
 586665.xyz:threatfox:100
 5ad92673.iqcentre.org:threatfox:90
+62goods2.fcox.net:threatfox:100
 658882.xyz:threatfox:100
 66cf5b8a.kahoh-official.com:threatfox:90
 685151.xyz:threatfox:100
@@ -221,7 +220,6 @@
 75.129.21.34.bc.googleusercontent.com:threatfox:90
 77b197ac.kaisar888alt.fun:threatfox:90
 7ac5363f.marshalassociates.com:threatfox:90
-7ejr7j1s.icansbc.org:threatfox:100
 7f562231.lordnking.com:threatfox:90
 7jp96pkarbujcutq2tngx.ghfdreses2frsza.gt0431.com:threatfox:90
 7keyvs.xyz:threatfox:100
@@ -250,10 +248,10 @@ a.betogel168.xyz:threatfox:100
 a.betung4d.org:threatfox:100
 a.met29.org:threatfox:100
 a.new77.org:threatfox:100
+a38d5dd7.hookupbuzz.org:threatfox:90
 a4.bestoto.net:threatfox:100
 a956b6c3.kahoh-official.com:threatfox:90
 aauuu88.com:threatfox:75
-aavcareer.ink:threatfox:85
 aavea22v.enbank.net:threatfox:100
 ab.betobat.org:threatfox:100
 abra-cadabra.sbs:threatfox:95
@@ -273,7 +271,6 @@ agent.microsoftsigner.net:threatfox:90
 ai.cypherx.cn:threatfox:80
 ai.guanchenkeji.xyz:threatfox:80
 ai.mi69.org:threatfox:100
-aiinvaders.art:threatfox:90
 airdriecounselling.ca:threatfox:100
 aj.bekel69.com:threatfox:100
 akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion:threatfox:100
@@ -303,7 +300,6 @@ ap.fa736.xyz:threatfox:90
 apedlow.help:threatfox:100
 api-logistic.com:threatfox:90
 api-runelite.net:threatfox:100
-api.aavcareer.ink:threatfox:85
 api.abra-cadabra.cfd:threatfox:100
 api.spx-auth-google.com:threatfox:75
 api.telegram.org:threatfox:90
@@ -355,13 +351,13 @@ aspergilluswebsite.website:threatfox:75
 aspserv.top:threatfox:100
 assets.flyno.xyz:threatfox:95
 audio-impressions.com:threatfox:90
+auth1.online:threatfox:90
 aventorix.website:threatfox:75
 avqeltronmixa.website:threatfox:75
 ax.muai.cc.cd:threatfox:80
 ay.betslot2.org:threatfox:100
 b-t-s.jp:threatfox:90
 b.000445.com:threatfox:95
-b.bejototto.org:threatfox:100
 b.betwings88.net:threatfox:100
 b.mg788.org:threatfox:100
 b1.belati188.org:threatfox:100
@@ -375,7 +371,6 @@ baxenolira.website:threatfox:90
 bba.a-way.fr:threatfox:100
 bdsm.savagebr.com:threatfox:100
 beartoto.net:threatfox:100
-bejototto.org:threatfox:100
 beka200.org:threatfox:100
 bekel69.com:threatfox:100
 bekeltoto.org:threatfox:100
@@ -415,6 +410,7 @@ betung4d.org:threatfox:100
 betwings88.net:threatfox:100
 bh.belati188.org:threatfox:100
 bidipikon.website:threatfox:75
+big5loto.org:threatfox:100
 billpro.in:threatfox:75
 biomountain.in:threatfox:100
 bisbehaustechnik.ch:threatfox:90
@@ -464,6 +460,7 @@ camillesuarez.com:threatfox:90
 cap-stat.pro:threatfox:75
 capitoniroberto.it:threatfox:100
 capnhatdddt-cccd.cc:threatfox:85
+caseconverter.it.com:threatfox:100
 catloverzz.club:threatfox:75
 caxools.click:threatfox:100
 cdn.atlas-techservices.help:threatfox:100
@@ -482,6 +479,7 @@ clematisturret.net:threatfox:75
 clickniadsforcheck.com:threatfox:75
 cliniquedentairehongrie.com:threatfox:90
 cm360.ch:threatfox:90
+cmcfd.cfd:threatfox:100
 cn.bentol76.org:threatfox:100
 cody77.noip.at:threatfox:75
 compyc.shop:threatfox:100
@@ -492,7 +490,6 @@ cp.beartoto.net:threatfox:100
 cq.bets808.org:threatfox:100
 creativehome.at:threatfox:90
 cryonex.sbs:threatfox:100
-culpablecommuting.info:threatfox:80
 cultmagazine.com.br:threatfox:90
 cummgngs.lol:threatfox:100
 customily.printedsimply.com:threatfox:90
@@ -547,7 +544,6 @@ distinctiontraining.com.au:threatfox:90
 diyarbakirevliyaoglunakliyat.cyou:threatfox:90
 dkzktu6tbyh7ax5ecpzjcyhetybepkeebh7wg6vux2f745mgz4tdomid.onion:threatfox:75
 dmlcommercialassets.com:threatfox:90
-docs.rs:threatfox:95
 dogsociety.ch:threatfox:90
 dontgiveup.work:threatfox:75
 doris.oppa.page:threatfox:100
@@ -557,7 +553,6 @@ dravexqoltima.website:threatfox:75
 drillbitsusa.com:threatfox:90
 droidbongoloh.website:threatfox:90
 drop47.tattoo:threatfox:100
-du8e07k9.jnmrf.org:threatfox:100
 dublin-proxy.company:threatfox:90
 dw4gma4l.linkbulantogel.shop:threatfox:100
 dw7ibk87023bonus.top:threatfox:90
@@ -597,7 +592,6 @@ elianagiaretta.com.br:threatfox:90
 elloryai.com:threatfox:95
 elt.ted.org.tr:threatfox:90
 emac-node10.inapi.click:threatfox:100
-employeecapture.com:threatfox:80
 endgroup.tonysepulveda.com:threatfox:100
 english.mitc.edu.vn:threatfox:100
 enjoymemes.com:threatfox:75
@@ -608,8 +602,8 @@ ertdyfiabwggujakd.duckdns.org:threatfox:95
 esejgsfm.com:threatfox:75
 estreda.lol:threatfox:100
 evnvietnam.cc:threatfox:85
-example.ulfheim.net:threatfox:95
 exponent.com.sg:threatfox:90
+extelar.com.br:threatfox:75
 exuviai.cloud:threatfox:100
 f.bdy108.org:threatfox:100
 f.md386.org:threatfox:100
@@ -628,12 +622,14 @@ fc.beartoto.net:threatfox:100
 fc0ivlqt.kunstmultimedia.nl:threatfox:100
 fcccyk-yoourr-pitaaarass.info:threatfox:100
 fck-yur-mamasita.info:threatfox:90
+fcox.net:threatfox:100
 fd.belok4d.org:threatfox:100
 fdghertherthrthertherthert.shop:threatfox:100
 fe.betobat.org:threatfox:100
 federalentity.literalshowdownmevsfeds.tr:threatfox:100
 fern-glide-mesa-vuum.pro:threatfox:75
 ferramentamoderna.shop:threatfox:100
+fg.big5loto.org:threatfox:100
 fgr.older-codes.beer:threatfox:100
 fienima888.com:threatfox:75
 filecopepodpipeline.com:threatfox:75
@@ -654,6 +650,7 @@ flycam.com.ua:threatfox:100
 fmyummk.com:threatfox:75
 fondation-beneteau.opci-ethnodoc.fr:threatfox:100
 fotonijkerk.nl:threatfox:100
+fotxi-146-70-116-163.run.pinggy-free.link:threatfox:94
 fp4yzhnz.goldkeybenefits.com:threatfox:100
 fredsontorres.com.br:threatfox:90
 freecitos.lol:threatfox:100
@@ -672,7 +669,6 @@ g.ne4d.org:threatfox:100
 g5dbjbzn2hifmgssxar66xn34wjnt5mco7crmmdhj4kqbvuwooba5fyd.onion:threatfox:100
 g6.bentol76.org:threatfox:100
 galenabartizan.info:threatfox:100
-gameguard.ac:threatfox:95
 gd8.betsport77.net:threatfox:100
 gdt.betogel168.xyz:threatfox:100
 gelshtad.com:threatfox:75
@@ -692,6 +688,7 @@ gt.beka200.org:threatfox:100
 gw.bengawan87.org:threatfox:100
 gw.mlb8.org:threatfox:100
 gy.bentol76.org:threatfox:100
+gypsyskiss.net:threatfox:100
 h.belandafc.org:threatfox:100
 h0ig4equ.meibuhr.com:threatfox:100
 h1.mi69.org:threatfox:100
@@ -721,9 +718,9 @@ hospitalsierramadre.com:threatfox:90
 hotelcapodistella-elba.com:threatfox:75
 hpg02dn7.kaisar888alt.fun:threatfox:100
 hr.bekeltoto.org:threatfox:100
+hsj.big5loto.org:threatfox:100
 hublot-proxy.company:threatfox:90
 huissshu.com:threatfox:75
-hurricanewoodwork.com:threatfox:100
 hyeqd09q.marshalassociates.com:threatfox:100
 i.beartoto.net:threatfox:100
 i.berlian989.org:threatfox:100
@@ -739,9 +736,7 @@ i47j6b4q.jpsfinancial.co.uk:threatfox:100
 i7get4qp.divaboutiquesulmona.com:threatfox:100
 i9cru2wc.miriamjangmd.com:threatfox:100
 iatelsham.com:threatfox:90
-icansbc.org:threatfox:100
 ichargeme.com:threatfox:100
-ietsfrans.com.co:threatfox:90
 igm.mat.br:threatfox:90
 ih.beton889.org:threatfox:100
 imas-uk.com:threatfox:100
@@ -757,7 +752,6 @@ infotonicsmedia.com:threatfox:90
 ink-shelter.com:threatfox:100
 innofab.srinol.com:threatfox:100
 innven.com:threatfox:90
-interiorglaze.co.uk:threatfox:100
 interlinkgloballogistics.com:threatfox:100
 inuifv.com:threatfox:75
 invora.to:threatfox:100
@@ -784,8 +778,8 @@ jestia.fr:threatfox:90
 jetsmarkjudoklub.dk:threatfox:100
 jf.benteng238.org:threatfox:100
 jinxclothing.com:threatfox:100
+jj48y9kw.gypsyskiss.net:threatfox:100
 jltx.cc.cd:threatfox:90
-jnmrf.org:threatfox:100
 jpsfinancial.co.uk:threatfox:100
 jq56ngqa.mdswpa.org.uk:threatfox:100
 jrfintel.com:threatfox:90
@@ -798,10 +792,8 @@ justbeeyou.img-pr.com:threatfox:100
 jx.betung4d.org:threatfox:100
 k.bekel69.com:threatfox:100
 k.bento124.net:threatfox:100
-k.mata1.net:threatfox:100
 k.md386.org:threatfox:100
 k7n5077i.livestreamingtogel.com:threatfox:100
-k9.bejototto.org:threatfox:100
 k9.bengbengtogel.net:threatfox:100
 kahoh-official.com:threatfox:100
 kaisar888alt.fun:threatfox:100
@@ -814,6 +806,7 @@ kefu.8skw.com:threatfox:95
 kefu.n3ws.net:threatfox:95
 ketoriloxisd.com:threatfox:75
 kfdgkdfogdkf.ingestrelay.com:threatfox:80
+ki.big5loto.org:threatfox:100
 killsect.co.uk:threatfox:100
 kipthen.shop:threatfox:100
 kirieshki.work:threatfox:75
@@ -839,7 +832,6 @@ l1rsk1qx.com:threatfox:75
 l4sg874r.nevillroadjunior.co.uk:threatfox:100
 l4x3s9v4.com:threatfox:75
 l6jado4e.liliagjerstad.com:threatfox:100
-l8.bejototto.org:threatfox:100
 lagozen.brunabufalieri.psc.br:threatfox:100
 lakberendezom.com:threatfox:75
 lamdoan.com:threatfox:90
@@ -868,16 +860,15 @@ limelightcomedy.com:threatfox:100
 link.idspider.net:threatfox:90
 linkbandarjudi.com:threatfox:100
 linkbulantogel.shop:threatfox:100
-linktrust1611.com:threatfox:100
 linuxcore.space:threatfox:100
 linuxsystem.xyz:threatfox:100
 literalshowdownmevsfeds.tr:threatfox:100
 littlegeeklost.com:threatfox:100
+livemparivahan.digital:threatfox:95
 livestreamingtogel.com:threatfox:100
 ljanskoret.no:threatfox:90
 ljx1i1n2.mbahtogel.info:threatfox:100
 ll.bekeltoto.org:threatfox:100
-llnvbtlh.free.tryportwarp.cc:threatfox:75
 lmsmission.org:threatfox:100
 looksta.icu:threatfox:100
 loosechangetoken.website-mockups.com:threatfox:90
@@ -886,7 +877,6 @@ lsuppnice.lol:threatfox:100
 lt.beta180.org:threatfox:100
 lucky6.top:threatfox:90
 lumaarredamenti.com:threatfox:100
-lux12.net:threatfox:100
 luxurycommercialbath.com:threatfox:100
 lybe.fr:threatfox:90
 lz0.benteng238.org:threatfox:100
@@ -909,7 +899,6 @@ mail.dhurbasatyakhabar.com:threatfox:90
 majesticbyb.com:threatfox:75
 mancomunidadbajoandarax.org:threatfox:100
 maniaqr.pics:threatfox:75
-manisaburunestetigi.com.tr:threatfox:75
 manlyglow.com:threatfox:90
 mantac2.duckdns.org:threatfox:95
 manual.ctisistemas.com.br:threatfox:100
@@ -920,7 +909,6 @@ marknicholsoninc.com:threatfox:100
 martiniluciano.com:threatfox:100
 marvilab.pt:threatfox:90
 mas.jabarrtoto.org:threatfox:75
-masaze-gabriela.cz:threatfox:90
 masdescapelans.com:threatfox:100
 masonicregalia.us:threatfox:90
 mastalenthr.com:threatfox:90
@@ -973,6 +961,7 @@ moxmet.de:threatfox:100
 mp.bekel69.com:threatfox:100
 mparivahan-bill.info:threatfox:95
 mparivahan-nxtgen10.org:threatfox:85
+mparivahan.click:threatfox:95
 mparivahan.nextgenn.link:threatfox:90
 mparivahan.nextgenn.site:threatfox:95
 mparivahanchallan.org:threatfox:95
@@ -989,6 +978,7 @@ muckanthropic.com:threatfox:100
 muckcoding.com:threatfox:100
 muckdeveloper.com:threatfox:100
 mukkik.forum:threatfox:75
+multiroblx.com:threatfox:100
 mx-station-llc.com:threatfox:80
 mx.bdy108.org:threatfox:100
 mxs66eey.hookupbuzz.org:threatfox:100
@@ -1003,7 +993,6 @@ n.bekel69.com:threatfox:100
 n.bekeltoto.org:threatfox:100
 n.bestoto.net:threatfox:100
 n.bettambak.org:threatfox:100
-n0.bejototto.org:threatfox:100
 n1.bengbengtogel.net:threatfox:100
 n3ws.net:threatfox:95
 n6.betogel168.xyz:threatfox:100
@@ -1023,12 +1012,13 @@ new-zone.club:threatfox:100
 new.motustop.com:threatfox:100
 new.pkbet999.org:threatfox:75
 new77.org:threatfox:100
-news.ycombinator.com:threatfox:95
 newwaymedia.de:threatfox:90
 nextgebmparivahan-m8.net:threatfox:85
 nextgenmparivahan.online:threatfox:95
 nextgenmparivahan.qpon:threatfox:85
 nextgenmparivahannn.pages.dev:threatfox:95
+nextgenmpariwahan.pages.dev:threatfox:95
+nextstephr.com:threatfox:100
 nj.benteng238.org:threatfox:100
 no377lme.livestreamingtogel.com:threatfox:100
 node.elloryai.com:threatfox:100
@@ -1050,7 +1040,6 @@ o9.beribu168.org:threatfox:100
 object.imagingdivinely.cc:threatfox:100
 oc2.beton889.org:threatfox:100
 ocean8.tattoo:threatfox:100
-oceanus.li:threatfox:90
 of.beng303.org:threatfox:100
 of.betobat.org:threatfox:100
 of3j1s1a.imas-uk.com:threatfox:100
@@ -1071,14 +1060,12 @@ ouaostiasmtans.com:threatfox:75
 outdoormeta.com:threatfox:90
 p.firstnet.si:threatfox:80
 p.met29.org:threatfox:100
-p1.bejototto.org:threatfox:100
 p7.betslot2.org:threatfox:100
 p7zgn7ykqtdcg62z4mic7f6a4l5m7z6rvyruoml2h6cbj2yq73t4i3yd.onion:threatfox:100
 pais.edu.py:threatfox:90
 paleasbest.top:threatfox:100
 pamea.eu:threatfox:90
 papelmojado.fr:threatfox:90
-part.bentojackpot.shop:threatfox:75
 pasitopasito.work:threatfox:75
 paulrandall.co.uk:threatfox:90
 pawrangers.com:threatfox:100
@@ -1096,12 +1083,14 @@ pluginapi.rest:threatfox:90
 poetimelessjewelcalculator.com:threatfox:100
 pogrebalen-transport.eu:threatfox:100
 point.matericofhal.rest:threatfox:90
+pomf2.lain.la:threatfox:95
 por1u5qs.killsect.co.uk:threatfox:100
 portaldepuntos.click:threatfox:75
 portaldrive7862.com:threatfox:100
 portalonline.live:threatfox:90
 posts.lichboltfactory.com:threatfox:90
 pp.bengawanjp88.org:threatfox:100
+pp7.big5loto.org:threatfox:100
 pr.bento124.net:threatfox:100
 prco100.click:threatfox:100
 premiosonline.click:threatfox:75
@@ -1160,11 +1149,9 @@ realrim.com:threatfox:100
 rebekkakuratli.fun:threatfox:90
 relay.coral-86.eu.org:threatfox:90
 relay.lightsquare.website:threatfox:100
-relay.robertsonins.co:threatfox:75
 releases.elloryai.com:threatfox:95
 remont-himki.com:threatfox:100
 rentalsonguam.com:threatfox:100
-report.changeme.com:threatfox:95
 research.naaf.tech:threatfox:80
 reshetdev.nethost.co.il:threatfox:100
 revolvepromo.com:threatfox:90
@@ -1178,6 +1165,7 @@ rhododendronliss.net:threatfox:100
 rishade.pro:threatfox:100
 rksxtktwok.com:threatfox:75
 rmdschoolandcollege.com:threatfox:75
+ro-gold.com:threatfox:100
 robinmack.com:threatfox:90
 rockcountyjumpstart.org:threatfox:100
 rolabs.pro:threatfox:100
@@ -1186,10 +1174,8 @@ rolexboysrichclub.com:threatfox:75
 rosamatsas.com:threatfox:100
 roshade.app:threatfox:100
 rpc.mevblocker.io:threatfox:75
-rt.pornhub.com:threatfox:95
 rw.berlian989.org:threatfox:100
 ryanmanns.com:threatfox:100
-s.bejototto.org:threatfox:100
 s.betslot2.org:threatfox:100
 s.bettambak.org:threatfox:100
 s.msf77.org:threatfox:100
@@ -1211,9 +1197,9 @@ scomper.store:threatfox:90
 scorpionlegal.net:threatfox:90
 sdkmaodwa.rest:threatfox:100
 sea327.tattoo:threatfox:100
-searchtag.top:threatfox:80
 sedaluxo.com:threatfox:75
 sejuris.com.br:threatfox:90
+sellingtheemirates.tv:threatfox:75
 semei-city.club:threatfox:75
 seoul-city.club:threatfox:75
 ser0xen.com:threatfox:95
@@ -1242,15 +1228,19 @@ sjtvc604.mancomunidadbajoandarax.org:threatfox:100
 sk.beka200.org:threatfox:100
 skaniostrasos.lt:threatfox:90
 slotsensi138.com:threatfox:100
+smafg.sch.id:threatfox:100
 smrtmall.com:threatfox:90
 snailcache.website:threatfox:75
 snoopdodging.work:threatfox:75
 so.bets808.org:threatfox:100
 societes-tunisie.avis-pros.com:threatfox:90
 soft.specialcraftbox.com:threatfox:75
+soikeo247.com:threatfox:75
 soiplast.com:threatfox:90
 sornutrition.com:threatfox:100
 sosalkina-penynita.info:threatfox:75
+southamericatravelspecialist.com:threatfox:75
+southrblx.com:threatfox:100
 sparise.co.jp:threatfox:100
 sparkvibe16.com:threatfox:100
 speedapi.dev:threatfox:80
@@ -1294,6 +1284,7 @@ t.me:threatfox:100
 t.mnd58.org:threatfox:100
 t.msf77.org:threatfox:100
 t3d97fa83.task.t1.ghost-relay.net:threatfox:80
+t4.betpaus138.org:threatfox:100
 t782b9fcc.task.t1.ghost-relay.net:threatfox:80
 t9894441e.task.t1.ghost-relay.net:threatfox:80
 t9ign87d.nevillroadinfant.co.uk:threatfox:100
@@ -1346,8 +1337,6 @@ trucknews.co.il:threatfox:100
 trungtamkdpt.vn:threatfox:90
 tt.belandafc.org:threatfox:100
 tubelaslkkshwr.club:threatfox:75
-tuningshop-pree.at:threatfox:75
-turfchokehold.info:threatfox:80
 txzy5704.hookuplens.org:threatfox:100
 tyhos.cc:threatfox:75
 tyruk.cc:threatfox:75
@@ -1371,6 +1360,7 @@ ukrainian-queens.com:threatfox:100
 un.belgia88.org:threatfox:100
 un.bengawan87.org:threatfox:100
 unim.uz:threatfox:100
+unishade.cc:threatfox:100
 unogame.fun:threatfox:100
 updatelinux.org:threatfox:100
 utro.usch.ru:threatfox:100
@@ -1380,7 +1370,6 @@ uy.mlb8.org:threatfox:100
 uy1b07bn.lordnking.com:threatfox:100
 v.bengawan87.org:threatfox:100
 v.bento124.net:threatfox:100
-v.lux12.net:threatfox:100
 v.md386.org:threatfox:100
 v.mdn68.org:threatfox:100
 v0u5ddjx.nellyelliott.co.uk:threatfox:100
@@ -1398,13 +1387,13 @@ vejd.hn:threatfox:95
 venice-city.club:threatfox:75
 venix-hub.mom:threatfox:75
 versalint.com:threatfox:75
+vh.big5loto.org:threatfox:100
 viewmparivahaninfo.help:threatfox:95
 vika.ch:threatfox:90
 virgendelapobreza.com:threatfox:100
 vishn-yas.mom:threatfox:75
 vishneviyjazz.ru:threatfox:75
 visokiywkaf.ru:threatfox:75
-vml.bdy108.org:threatfox:100
 vpn56yvd.kitesurfcaboverde.com:threatfox:100
 vul.globalrouter.shop:threatfox:80
 vw.betjek42.net:threatfox:100
@@ -1448,11 +1437,11 @@ www.austinkinlerllc.stampinwithaheart.com:threatfox:100
 www.bel-export.com:threatfox:90
 www.blishop.ch:threatfox:90
 www.bm99zq.net:threatfox:75
-www.bollywoodbistro.fr:threatfox:90
 www.bookbroker.ca:threatfox:90
 www.bowlgraphics.com.au:threatfox:90
 www.brazilianjusticeconnection.com:threatfox:90
 www.casasbeirario.com.br:threatfox:90
+www.chivor.de:threatfox:100
 www.cityconnect.com.br:threatfox:90
 www.danieltschumi.com:threatfox:90
 www.delavan.oh.cazarindev.com:threatfox:100
@@ -1469,6 +1458,7 @@ www.handersonfrota.com.br:threatfox:100
 www.houtadvising.com:threatfox:90
 www.itchy.fr:threatfox:90
 www.kadagile.org:threatfox:90
+www.krekuged.com:threatfox:100
 www.krungsriv1.com:threatfox:90
 www.leberousse.ch:threatfox:90
 www.luthmantreeservice.com:threatfox:100
@@ -1490,13 +1480,12 @@ www.scgrandiimpianti.it:threatfox:100
 www.snowdoniagin.com:threatfox:90
 www.stagedance.eu:threatfox:100
 www.streamtvpp.net:threatfox:80
+www.successfulfathering.com:threatfox:100
 www.synonym.be:threatfox:90
 www.tecnoincol.com.co:threatfox:90
 www.tinselandwhiskey.com:threatfox:100
 www.tokukago.jp:threatfox:80
 www.urbimar.cl:threatfox:90
-www.useragentstring.com:threatfox:95
-www.velkacenamohelnice.cz:threatfox:75
 www.vertigoedizioni.blog:threatfox:100
 www.vivianasoto.vivianasoto.com:threatfox:100
 www.wackychimp.com:threatfox:100
@@ -1508,7 +1497,6 @@ x.ssssoo.top:threatfox:80
 x4t.beta180.org:threatfox:100
 x5.mlb8.org:threatfox:100
 x9n9.waps-pggaming.com:threatfox:75
-xcblrqx7.hurricanewoodwork.com:threatfox:100
 xflihwa5te8nzknv6k.pages.dev:threatfox:75
 xh.betjek42.net:threatfox:100
 xightne.click:threatfox:100
@@ -1534,6 +1522,7 @@ yf.beartoto.net:threatfox:100
 yn.betung4d.org:threatfox:100
 yono7777.com:threatfox:90
 yookuytyb.vip:threatfox:75
+youtb5st.top:threatfox:100
 yprius.co:threatfox:100
 yr.betogel168.xyz:threatfox:100
 yrokistorii.ru:threatfox:75
@@ -1558,7 +1547,6 @@ zetaiavia.website:threatfox:75
 zf.benkel69.com:threatfox:75
 zm.bekeltoto.org:threatfox:100
 zonxh.shop:threatfox:100
-zopopotit.website:threatfox:75
 zorvix.cc:threatfox:75
 zp.beribu168.org:threatfox:100
 zs.betsport77.net:threatfox:100

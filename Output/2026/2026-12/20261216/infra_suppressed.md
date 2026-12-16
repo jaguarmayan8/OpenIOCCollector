@@ -1,6 +1,6 @@
 # Shared-infrastructure domains suppressed from the CDB list
 
-120524 URL(s) across 81 host(s) - 97.4% of 123709 rows with a host.
+122270 URL(s) across 86 host(s) - 97.4% of 125482 rows with a host.
 
 These are platform domains, not payload domains. Blocking them would
 match the platform instead of the malware. The full URLs are preserved
@@ -8,25 +8,30 @@ in the day's release asset (`iocs-<date>`).
 
 | Host | URLs | Matched rule | Sample URL |
 | --- | --- | --- | --- |
-| `raw.githubusercontent.com` | 115051 | `platform:githubusercontent.com` | https://raw.githubusercontent.com/RajDonga09/aws_s3/refs/heads/main/lib/public/fonts/fa-solid-700.ttf |
-| `github.com` | 4856 | `platform:github.com` | https://github.com/test-organization-sheryians/client/releases/download/v1.0.0/client-x64-Windows-MSVC.exe |
+| `raw.githubusercontent.com` | 116774 | `platform:githubusercontent.com` | https://raw.githubusercontent.com/akashtawar/Student-Admin-Dashboard/refs/heads/main/eslint.config.js |
+| `github.com` | 4859 | `platform:github.com` | https://github.com/askar91111-alt/Sae/releases/download/1.1/kocha.exe |
 | `www.dropbox.com` | 122 | `platform:dropbox.com` | https://www.dropbox.com/scl/fi/fonzsph5ck6wpzsl6knfb/build1.exe?rlkey=vz44mda2ee5onemfxfqrrtnri&st=4b7mrb5q&dl=1 |
+| `gitlab.com` | 109 | `platform:gitlab.com` | https://gitlab.com/Memorygod/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more-98597/-/raw/main/eft_hack.zip |
 | `cdn.discordapp.com` | 100 | `platform:discordapp.com` | https://cdn.discordapp.com/attachments/1576038460299550770/1582569658232610836/Latest_New_Version.zip |
-| `gitlab.com` | 97 | `platform:gitlab.com` | https://gitlab.com/Deadmemoriess/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more/-/raw/main/eft_hack.zip |
 | `drive.google.com` | 96 | `platform:drive.google.com` | https://drive.google.com/uc?export=download&id=1Q3TGAz3pg7DNQ_5hjAD2mlhUQd7zkIDn |
 | `release-assets.githubusercontent.com` | 81 | `platform:githubusercontent.com` | https://release-assets.githubusercontent.com/github-production-release-asset/1487150286/70745acb-3875-4d0a-9524-a40f204287ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-07T15%3A29%3A57Z&rscd=attachment%3B+filename%3DInstaller-x64-v1.3.7.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-07T14%3A29%3A41Z&ske=2026-12-07T15%3A29%3A57Z&sks=b&skv=2018-11-09&sig=4jIHdjYE%2FbodUpeIdh5HOuhir%2FKi8JZk2KgvElZdxzI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjY1NTkyMiwibmJmIjoxNzk2NjU0MTIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kCAob_LYsCpBPI2qNIUtBORUi6HC17BEMDRPtRoqGh8&response-content-disposition=attachment%3B%20filename%3DInstaller-x64-v1.3.7.zip&response-content-type=application%2Foctet-stream |
 | `files.catbox.moe` | 15 | `platform:catbox.moe` | https://files.catbox.moe/qa213k.sh |
 | `circuits-partners-resolved-peas.trycloudflare.com` | 8 | `platform:trycloudflare.com` | https://circuits-partners-resolved-peas.trycloudflare.com/sh?t=171k1 |
-| `www.mediafire.com` | 6 | `platform:mediafire.com` | https://www.mediafire.com/file/uxnn8brjxxvwip7/Anubis_Beta_0_9_9_1_(1).jar/file |
+| `www.mediafire.com` | 7 | `platform:mediafire.com` | https://www.mediafire.com/file/s8rfhnrc8z47ln5/valorant_v1.0 |
 | `pins-talks-towns-yes.trycloudflare.com` | 5 | `platform:trycloudflare.com` | https://pins-talks-towns-yes.trycloudflare.com/README_BECAUSE_FLAMINGO_IS_MY_FAVORITE_YOUTUBE.txt |
 | `alphaprod.s3.amazonaws.com` | 4 | `platform:amazonaws.com` | https://alphaprod.s3.amazonaws.com/AWS/100__destined_for_your_love_936022961/node-kit-selfbuild.tar.gz |
 | `pixeldrain.com` | 4 | `platform:pixeldrain.com` | https://pixeldrain.com/api/file/3aq3Qfd6?download |
 | `sip-exciting-maximum-assurance.trycloudflare.com` | 4 | `platform:trycloudflare.com` | https://sip-exciting-maximum-assurance.trycloudflare.com/boot.sh?l=diag |
 | `dl.dropboxusercontent.com` | 4 | `platform:dropboxusercontent.com` | https://dl.dropboxusercontent.com/scl/fi/yqp8y3v4695qent56wn9a/SeraitsGame-Setup-1.0.0.exe?rlkey=7dzfoia9hpobrf2ani7x96b61&st=v2a3w5j8 |
+| `dpaste.com` | 3 | `platform:dpaste.com` | https://dpaste.com/4J5YXJ5XN.txt |
 | `finances-horizon-distance-architects.trycloudflare.com` | 3 | `platform:trycloudflare.com` | https://finances-horizon-distance-architects.trycloudflare.com/dl/robrun-spoofer/RobRunSpoofer-v1.5.9-x64.zip |
 | `min-responsibilities-characterization-grateful.trycloudflare.com` | 2 | `platform:trycloudflare.com` | https://min-responsibilities-characterization-grateful.trycloudflare.com/get/alore |
 | `storage.googleapis.com` | 2 | `platform:storage.googleapis.com` | https://storage.googleapis.com/gts-files-2026/3fea1f0b-c532-4ccf-82f0-3f6b8c625b75/Mirwell_Express_Load314752.html |
 | `download2294.mediafire.com` | 2 | `platform:mediafire.com` | https://download2294.mediafire.com/0ab4bsnyxzgg2nRmyikP8J3Wl8PPU8aaEDLhj2Q4qhhjzv_yvrRwiKtCl35vtnGU38mI00Rqa8TpvQeDIRlf9DURPhsHc3SRCaH_CCutmIgL5vBGCfelxATCaXZ9hkarl3OELYGYgyBxhyblqOD-q5fz5huxEDLgJkL5PJIl2xE/krd5eej1cse8u89/CrimsonMods.zip |
+| `86luzljunqtxp7vp.s3.ap-northeast-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://86luzljunqtxp7vp.s3.ap-northeast-1.amazonaws.com/SMBC.apk |
+| `p5uspupjlh3l51.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://p5uspupjlh3l51.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
+| `8gqr5e7vyc3v4vm.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://8gqr5e7vyc3v4vm.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
+| `g5newadh2fu6jtsb.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://g5newadh2fu6jtsb.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
 | `lieae2h63yte59.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://lieae2h63yte59.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
 | `2norn6o7s288t.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://2norn6o7s288t.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
 | `fzsapvpslhme8j.s3.ap-south-1.amazonaws.com` | 1 | `platform:amazonaws.com` | https://fzsapvpslhme8j.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk |
@@ -53,10 +58,5 @@ in the day's release asset (`iocs-<date>`).
 | `ucb313712c360b353a6e35042f09.dl.dropboxusercontent.com` | 1 | `platform:dropboxusercontent.com` | https://ucb313712c360b353a6e35042f09.dl.dropboxusercontent.com/cd/0/get/DNTnf5XnpFv3r12TAS19FjrcZDARZq4pEtnMoBcX1CsbnxSHABvWkgUABU4NortnY_Fu770OvzMcx-Onaxa2_0xbpxZMCmZ87HXKSRGVvOPCXxO9h95yyCNis8CX0mmaMgqP_sIczDydb01MHsaqLelX/file?dl=1 |
 | `firebasestorage.googleapis.com` | 1 | `platform:firebasestorage.googleapis.com` | https://firebasestorage.googleapis.com/v0/b/cb-txid.firebasestorage.app/o/en_acrobat.msi?alt=media&token=82e15d4e-2f68-4629-b5cc-52a8153ffcf2 |
 | `price-yea-doctors-oxygen.trycloudflare.com` | 1 | `platform:trycloudflare.com` | https://price-yea-doctors-oxygen.trycloudflare.com/RobloxUpdater.exe |
-| `download2285.mediafire.com` | 1 | `platform:mediafire.com` | https://download2285.mediafire.com/c28iyd6dkbvgXmtodTpPuJ96we6CgCiTmT7GLrvbvIN63YRV7mowKwyFOeNAi-GE7sXZPkhCgUqQAPLee-TxecUInhhTEyglJeKLo6JaqRsgf56WHx0e5k0eG0Nvun-q4iGsN3sTYxag7YqyX-dkEoTHfFjC_qRXLnSoEdEiKQM/y93fw71aphm7yla/Luna.zip |
-| `discord.com` | 1 | `platform:discord.com` | https://discord.com/api/webhooks/1577030871335047311/ |
-| `treasurer-dietary-designed-conversation.trycloudflare.com` | 1 | `platform:trycloudflare.com` | https://treasurer-dietary-designed-conversation.trycloudflare.com/document.vbs |
-| `download1076.mediafire.com` | 1 | `platform:mediafire.com` | https://download1076.mediafire.com/w2hjvqsuashgKSUld2SzBM1rhFE3LYjDkLevFBh_lSBtg01jCCfIm9eQNuLPNnloIsJUUYiqSmmuQwtIfJVeVtaalrCVTNzdfbMP4eTQ0vWHa6Hpt4O0Y_7VsCMC9_2LnB8cMtZ-JbT13dJcTbcf4NyubWEyvxERccEOrrXtfOs/zadax2eyjxf2bhv/Loader+v2.6.zip |
-| `store-eu-par-12.gofile.io` | 1 | `platform:gofile.io` | https://store-eu-par-12.gofile.io/download/direct/49e114aa-113e-407d-9ec6-a8e7921a2783/bazingaX.zip |
 
-_...and 31 more hosts._
+_...and 36 more hosts._

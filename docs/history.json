@@ -1208,14 +1208,14 @@
 },
 {
 "date": "2026-12-16",
-"ips": 154310,
-"domains": 2584,
-"hashes": 4617,
-"published": 161511,
-"raw": 322363,
+"ips": 154351,
+"domains": 2578,
+"hashes": 4491,
+"published": 161420,
+"raw": 324270,
 "feeds_with_data": 5,
 "feeds_total": 6,
-"new": 19442,
-"dropped": 21551
+"new": 250,
+"dropped": 341
 }
 ]

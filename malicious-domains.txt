@@ -153,7 +153,6 @@
 11111111111111111111111111111111.solosquad.cfd:urlhaus
 1117kkllj.oss-cn-hongkong.aliyuncs.com:urlhaus
 114514shit.top:urlhaus
-120fps.pages.dev:urlhaus
 1215a197.dlt961go.top:threatfox:90|urlhaus
 123872.xyz:urlhaus
 138.124.180:urlhaus
@@ -164,7 +163,7 @@
 179.43.175.22.nip.io:threatfox:100
 17f04aa6.goldkeybenefits.com:threatfox:90
 18tllktok.xyz:urlhaus
-195.178.110.200.sslip.io:threatfox:90|urlhaus
+195.178.110.200.sslip.io:urlhaus
 1buhxttb.limelightcomedy.com:threatfox:100
 1ee748fa.marshalassociates.com:threatfox:90
 1khjl1bx.angieeverhart.com:threatfox:100
@@ -184,14 +183,13 @@
 264108.xyz:threatfox:100|urlhaus
 2c.jcynl.xyz:threatfox:80
 2chao6hx.poetimelessjewelcalculator.com:threatfox:100
-2cliksads.rf.gd:threatfox:90
 2e08aa07.iqcentre.org:threatfox:90
 2e589580.juaraasiamacau.com:threatfox:90
+2esolucoes.com.br:threatfox:90
 2fjw5xr3.divaboutiquesulmona.com:threatfox:100
 2glossy.com:urlhaus
 2nodsi9i.martiniluciano.com:threatfox:100
 2qqqqq.oss-cn-hongkong.aliyuncs.com:urlhaus
-2xf5lfe6.interiorglaze.co.uk:threatfox:100
 2xx2.org:threatfox:75
 3266666.xyz:threatfox:100
 32win.app:threatfox:75
@@ -229,6 +227,7 @@
 57uu88.net:threatfox:75
 586665.xyz:threatfox:100
 5ad92673.iqcentre.org:threatfox:90
+62goods2.fcox.net:threatfox:100
 658882.xyz:threatfox:100
 66cf5b8a.kahoh-official.com:threatfox:90
 685151.xyz:threatfox:100
@@ -246,7 +245,6 @@
 77b197ac.kaisar888alt.fun:threatfox:90
 79.43.175.22.nip.io:urlhaus
 7ac5363f.marshalassociates.com:threatfox:90
-7ejr7j1s.icansbc.org:threatfox:100
 7f562231.lordnking.com:threatfox:90
 7jp96pkarbujcutq2tngx.ghfdreses2frsza.gt0431.com:threatfox:90|urlhaus
 7keyvs.xyz:threatfox:100
@@ -278,13 +276,13 @@ a.betung4d.org:threatfox:100
 a.mangr.shop:urlhaus
 a.met29.org:threatfox:100
 a.new77.org:threatfox:100
+a38d5dd7.hookupbuzz.org:threatfox:90
 a4.bestoto.net:threatfox:100
 a956b6c3.kahoh-official.com:threatfox:90
 aajsoivonme-12369.oss-cn-hongkong.aliyuncs.com:urlhaus
 aasdfvgdafb.duckdns.org:urlhaus
 aasss111222222.tos-cn-beijing.volces.com:urlhaus
 aauuu88.com:threatfox:75
-aavcareer.ink:threatfox:85
 aavea22v.enbank.net:threatfox:100
 ab.betobat.org:threatfox:100
 abgabenportal.de:urlhaus
@@ -320,7 +318,7 @@ ahranvalves.com:urlhaus
 ai.cypherx.cn:threatfox:80
 ai.guanchenkeji.xyz:threatfox:80
 ai.mi69.org:threatfox:100
-aiinvaders.art:threatfox:90|urlhaus
+aiinvaders.art:urlhaus
 airbit.online:urlhaus
 airdriecounselling.ca:threatfox:100
 aisizhushouaisl.oss-cn-hongkong.aliyuncs.com:urlhaus
@@ -360,7 +358,6 @@ apedlow.help:threatfox:100
 apexfilehosting.xyz:urlhaus
 api-logistic.com:threatfox:90
 api-runelite.net:threatfox:100|urlhaus
-api.aavcareer.ink:threatfox:85
 api.abra-cadabra.cfd:threatfox:100
 api.jsonbin.io:urlhaus
 api.jsonstorage.net:urlhaus
@@ -374,6 +371,7 @@ app.dposs.cc:urlhaus
 app.gerhodd.com:urlhaus
 app41.gerhodd.com:urlhaus
 applestore.host:urlhaus
+apptool63.cc:urlhaus
 apt.geometragroup.ru:threatfox:75
 aqringagook.website:threatfox:75
 aqua04.tattoo:urlhaus
@@ -426,6 +424,7 @@ aspserv.top:threatfox:100|urlhaus
 assets.flyno.xyz:threatfox:95|urlhaus
 atomicplanets.cc:urlhaus
 audio-impressions.com:threatfox:90
+auth1.online:threatfox:90
 authguild.net:urlhaus
 avalonmc.fun:urlhaus
 aventorix.website:threatfox:75
@@ -435,7 +434,6 @@ ax.muai.cc.cd:threatfox:80
 ay.betslot2.org:threatfox:100
 b-t-s.jp:threatfox:90
 b.000445.com:threatfox:95
-b.bejototto.org:threatfox:100
 b.betwings88.net:threatfox:100
 b.mg788.org:threatfox:100
 b1.belati188.org:threatfox:100
@@ -454,7 +452,6 @@ bbos.1337.cx:urlhaus
 bd.0fykj.com:urlhaus
 bdsm.savagebr.com:threatfox:100
 beartoto.net:threatfox:100
-bejototto.org:threatfox:100
 beka200.org:threatfox:100
 bekel69.com:threatfox:100
 bekeltoto.org:threatfox:100
@@ -507,6 +504,7 @@ beyondpilot.com:urlhaus
 bh.belati188.org:threatfox:100
 bhenchod.rabinda-sarobar.online:urlhaus
 bidipikon.website:threatfox:75
+big5loto.org:threatfox:100
 bikm1.hypstock.info:urlhaus
 bikm2.hypstock.info:urlhaus
 bikm3.hypstock.info:urlhaus
@@ -591,6 +589,7 @@ captcha.trip-79.at:urlhaus
 captcha.trip81co.co:urlhaus
 capturaya.pages.dev:urlhaus
 casasmediterraneas.com:urlhaus
+caseconverter.it.com:threatfox:100
 cassiteritecashel.info:urlhaus
 catloverzz.club:threatfox:75
 caxools.click:threatfox:100
@@ -648,7 +647,7 @@ cloudflare-verify.cloud:urlhaus
 cloudgateapp.net:urlhaus
 clousesacehardware.screenconnect.com:urlhaus
 cm360.ch:threatfox:90
-cmcfd.cfd:urlhaus
+cmcfd.cfd:threatfox:100|urlhaus
 cmir.mx:urlhaus
 cn.bentol76.org:threatfox:100
 code.gerhodd.com:urlhaus
@@ -670,7 +669,6 @@ cq.bets808.org:threatfox:100
 creativehome.at:threatfox:90
 cryonex.sbs:threatfox:100
 csjdasioeqwgpt.com:urlhaus
-culpablecommuting.info:threatfox:80
 cultmagazine.com.br:threatfox:90
 cummgngs.lol:threatfox:100
 curiumreborn.phantomstealer.st:urlhaus
@@ -759,7 +757,6 @@ dlk7m2xq.0dp.workers.dev:urlhaus
 dmlcommercialassets.com:threatfox:90
 dnfgz.buzz:urlhaus
 doc.pdf-unico.lat:urlhaus
-docs.rs:threatfox:95
 docsloaded.site:urlhaus
 documentary-evidence-69273549.pages.dev:urlhaus
 documentazione.siap.cloud:urlhaus
@@ -784,8 +781,8 @@ drillbitsusa.com:threatfox:90
 drisneycdn.com:urlhaus
 drive.usercontent.google.com:urlhaus
 droidbongoloh.website:threatfox:90
+drop.example:urlhaus
 drop47.tattoo:threatfox:100|urlhaus
-du8e07k9.jnmrf.org:threatfox:100
 dual2watch.com:urlhaus
 dublin-proxy.company:threatfox:90
 dw4gma4l.linkbulantogel.shop:threatfox:100
@@ -817,7 +814,6 @@ e.msbet.org:threatfox:100
 e.msf77.org:threatfox:100
 e.new77.org:threatfox:100
 e1dry4eo.marknicholsoninc.com:threatfox:100
-e2b4u-app.pages.dev:urlhaus
 e2mff2neh2.com:threatfox:75
 e8fac5f2.hookupbuzz.org:threatfox:90
 e94e51a3.luxurycommercialbath.com:threatfox:90
@@ -856,7 +852,6 @@ elloryai.com:threatfox:95
 elt.ted.org.tr:threatfox:90
 elwqelwqele.duckdns.org:urlhaus
 emac-node10.inapi.click:threatfox:100
-employeecapture.com:threatfox:80
 endgroup.tonysepulveda.com:threatfox:100
 english.mitc.edu.vn:threatfox:100
 enjoymemes.com:threatfox:75
@@ -871,13 +866,13 @@ estreda.lol:threatfox:100
 ethereum-electrum.com:urlhaus
 evnvietnam.cc:threatfox:85
 ew-lipsflowers.rest:urlhaus
-example.ulfheim.net:threatfox:95
 examples2.pages.dev:urlhaus
 exec.gerhodd.com:urlhaus
 exec36.gerhodd.com:urlhaus
 exec62.gerhodd.com:urlhaus
 exponent.com.sg:threatfox:90
 exportrelay.net:urlhaus
+extelar.com.br:threatfox:75
 extera-plugins-updater.club:urlhaus
 exuviai.cloud:threatfox:100
 eyp.hyperseqk.icu:urlhaus
@@ -907,6 +902,7 @@ fc.beartoto.net:threatfox:100
 fc0ivlqt.kunstmultimedia.nl:threatfox:100
 fcccyk-yoourr-pitaaarass.info:threatfox:100
 fck-yur-mamasita.info:threatfox:90
+fcox.net:threatfox:100
 fd.belok4d.org:threatfox:100
 fd2.eu:urlhaus
 fdghertherthrthertherthert.shop:threatfox:100|urlhaus
@@ -919,9 +915,11 @@ fern46.com:urlhaus
 feroxtechnologies.solutions:urlhaus
 ferramentamoderna.shop:threatfox:100
 ffs-downloads.pages.dev:urlhaus
+fg.big5loto.org:threatfox:100
 fghtfghjfdjfdj.com:urlhaus
 fgr.older-codes.beer:threatfox:100
 fienima888.com:threatfox:75
+file-installer.cc:urlhaus
 file-loader.sbs:urlhaus
 file.celciuscreditor.com:urlhaus
 filecopepodpipeline.com:threatfox:75
@@ -959,10 +957,12 @@ flycam.com.ua:threatfox:100
 fmyummk.com:threatfox:75
 fondation-beneteau.opci-ethnodoc.fr:threatfox:100
 fotonijkerk.nl:threatfox:100
+fotxi-146-70-116-163.run.pinggy-free.link:threatfox:94
 foxxdentalpbx.mtechli.com:urlhaus
 fp4yzhnz.goldkeybenefits.com:threatfox:100
 frabjous-truffle-3505f4.netlify.app:urlhaus
 fredsontorres.com.br:threatfox:90
+free-software.cc:urlhaus
 freeandcracked.app:urlhaus
 freecitos.lol:threatfox:100|urlhaus
 friendsoftorreabbey.com:urlhaus
@@ -987,7 +987,6 @@ g.ne4d.org:threatfox:100
 g5dbjbzn2hifmgssxar66xn34wjnt5mco7crmmdhj4kqbvuwooba5fyd.onion:threatfox:100
 g6.bentol76.org:threatfox:100
 galenabartizan.info:threatfox:100
-gameguard.ac:threatfox:95
 gamma.gerhodd.com:urlhaus
 ganeer.com:urlhaus
 gatekeepercore.pro:urlhaus
@@ -1045,6 +1044,7 @@ gw.mlb8.org:threatfox:100
 gwtunnel.sbs:urlhaus
 gy.bentol76.org:threatfox:100
 gyp.hyperseqk.icu:urlhaus
+gypsyskiss.net:threatfox:100
 h-hss-za.co:urlhaus
 h.belandafc.org:threatfox:100
 h0ig4equ.meibuhr.com:threatfox:100
@@ -1114,10 +1114,10 @@ hpg02dn7.kaisar888alt.fun:threatfox:100
 hpp.duxlip.icu:urlhaus
 hr.bekeltoto.org:threatfox:100
 hrgewrws.cc:urlhaus
+hsj.big5loto.org:threatfox:100
 hub.gerhodd.com:urlhaus
 hublot-proxy.company:threatfox:90
 huissshu.com:threatfox:75
-hurricanewoodwork.com:threatfox:100
 huzz-client.com:urlhaus
 hyeqd09q.marshalassociates.com:threatfox:100
 hyp.hyperseqk.icu:urlhaus
@@ -1140,10 +1140,8 @@ i7get4qp.divaboutiquesulmona.com:threatfox:100
 i9cru2wc.miriamjangmd.com:threatfox:100
 iatelsham.com:threatfox:90
 ibs-portable.com:urlhaus
-icansbc.org:threatfox:100
 ichargeme.com:threatfox:100
 identyclick.com:urlhaus
-ietsfrans.com.co:threatfox:90
 igat.sn:urlhaus
 igm.mat.br:threatfox:90
 ih.beton889.org:threatfox:100
@@ -1170,7 +1168,6 @@ infotonicsmedia.com:threatfox:90
 ink-shelter.com:threatfox:100
 innofab.srinol.com:threatfox:100
 innven.com:threatfox:90
-interiorglaze.co.uk:threatfox:100
 interlinkgloballogistics.com:threatfox:100
 inuifv.com:threatfox:75
 invite-track.top:urlhaus
@@ -1209,8 +1206,8 @@ jetsmarkjudoklub.dk:threatfox:100
 jf.benteng238.org:threatfox:100
 jimmjatrial.screenconnect.com:urlhaus
 jinxclothing.com:threatfox:100|urlhaus
+jj48y9kw.gypsyskiss.net:threatfox:100
 jltx.cc.cd:threatfox:90
-jnmrf.org:threatfox:100
 jogetniboss.com:urlhaus
 joinspaysoutsinfs.com:urlhaus
 jonathanelsteinlaw.com:urlhaus
@@ -1229,11 +1226,9 @@ jx.betung4d.org:threatfox:100
 jxpxknskuarn.github.io:urlhaus
 k.bekel69.com:threatfox:100
 k.bento124.net:threatfox:100
-k.mata1.net:threatfox:100
 k.md386.org:threatfox:100
 k.vietnam852.com:urlhaus
 k7n5077i.livestreamingtogel.com:threatfox:100
-k9.bejototto.org:threatfox:100
 k9.bengbengtogel.net:threatfox:100
 kahoh-official.com:threatfox:100
 kaisar888alt.fun:threatfox:100
@@ -1252,6 +1247,7 @@ ketoriloxisd.com:threatfox:75
 keyhole-tunnel.sbs:urlhaus
 kfdgkdfogdkf.ingestrelay.com:threatfox:80
 kg8wvmar.stevenheyman.com:urlhaus
+ki.big5loto.org:threatfox:100
 killsect.co.uk:threatfox:100
 kipthen.shop:threatfox:100
 kirieshki.work:threatfox:75
@@ -1294,7 +1290,6 @@ l1rsk1qx.com:threatfox:75
 l4sg874r.nevillroadjunior.co.uk:threatfox:100
 l4x3s9v4.com:threatfox:75
 l6jado4e.liliagjerstad.com:threatfox:100
-l8.bejototto.org:threatfox:100
 lab.gerhodd.com:urlhaus
 lagozen.brunabufalieri.psc.br:threatfox:100
 lai.windows22.help:urlhaus
@@ -1343,17 +1338,17 @@ link.gerhodd.com:urlhaus
 link.idspider.net:threatfox:90
 linkbandarjudi.com:threatfox:100
 linkbulantogel.shop:threatfox:100
-linktrust1611.com:threatfox:100
+linkspace.su:urlhaus
 linuxcore.space:threatfox:100
 linuxsystem.xyz:threatfox:100
 literalshowdownmevsfeds.tr:threatfox:100
 littlegeeklost.com:threatfox:100
 live.sysinternals.com:urlhaus
+livemparivahan.digital:threatfox:95
 livestreamingtogel.com:threatfox:100
 ljanskoret.no:threatfox:90
 ljx1i1n2.mbahtogel.info:threatfox:100
 ll.bekeltoto.org:threatfox:100
-llnvbtlh.free.tryportwarp.cc:threatfox:75
 lmsmission.org:threatfox:100
 loayardes.cc:urlhaus
 lol.businesstour.net:urlhaus
@@ -1371,7 +1366,6 @@ lumen-ivory.com:urlhaus
 luna.gerhodd.com:urlhaus
 luna78.gerhodd.com:urlhaus
 lunnar.icu:urlhaus
-lux12.net:threatfox:100
 luxapi.icu:urlhaus
 luxurycommercialbath.com:threatfox:100
 lvr-system.de:urlhaus
@@ -1379,7 +1373,7 @@ lvz-system.de:urlhaus
 lybe.fr:threatfox:90
 lz0.benteng238.org:threatfox:100
 lza26r76.mnemosynepop.com:threatfox:100
-m-parivahangov.pages.dev:threatfox:95
+m-parivahangov.pages.dev:threatfox:95|urlhaus
 m.199slotbar.com:threatfox:75
 m.484betnblue.com:threatfox:75
 m.535grandbetting.com:threatfox:75
@@ -1400,7 +1394,6 @@ majesticbyb.com:threatfox:75
 maltavps.online:urlhaus
 mancomunidadbajoandarax.org:threatfox:100
 maniaqr.pics:threatfox:75
-manisaburunestetigi.com.tr:threatfox:75
 manlyglow.com:threatfox:90
 mantac2.duckdns.org:threatfox:95
 manual.ctisistemas.com.br:threatfox:100
@@ -1412,7 +1405,6 @@ marknicholsoninc.com:threatfox:100
 martiniluciano.com:threatfox:100
 marvilab.pt:threatfox:90
 mas.jabarrtoto.org:threatfox:75
-masaze-gabriela.cz:threatfox:90
 masdescapelans.com:threatfox:100
 masonicregalia.us:threatfox:90
 mastalenthr.com:threatfox:90
@@ -1495,6 +1487,7 @@ mparivahaanchallan02.duckdns.org:urlhaus
 mparivahaann08.duckdns.org:urlhaus
 mparivahan-bill.info:threatfox:95
 mparivahan-nxtgen10.org:threatfox:85|urlhaus
+mparivahan.click:threatfox:95
 mparivahan.nextgenn.link:threatfox:90|urlhaus
 mparivahan.nextgenn.site:threatfox:95|urlhaus
 mparivahanchallan.org:threatfox:95|urlhaus
@@ -1519,6 +1512,7 @@ multihub.ink:urlhaus
 multirbx.foo:urlhaus
 multiroblox.app:urlhaus
 multiroblox.cc:urlhaus
+multiroblx.com:threatfox:100
 muniebiz.com:urlhaus
 mwpbajfkkrozdtwazwzk.supabase.co:urlhaus
 mx-station-llc.com:threatfox:80
@@ -1536,7 +1530,6 @@ n.bekel69.com:threatfox:100
 n.bekeltoto.org:threatfox:100
 n.bestoto.net:threatfox:100
 n.bettambak.org:threatfox:100
-n0.bejototto.org:threatfox:100
 n1.bengbengtogel.net:threatfox:100
 n3ws.net:threatfox:95|urlhaus
 n6.betogel168.xyz:threatfox:100
@@ -1561,13 +1554,14 @@ new-zone.club:threatfox:100
 new.motustop.com:threatfox:100
 new.pkbet999.org:threatfox:75
 new77.org:threatfox:100
-news.ycombinator.com:threatfox:95
 newwaymedia.de:threatfox:90
 nextgebmparivahan-m8.net:threatfox:85|urlhaus
 nextgenmparivahan.online:threatfox:95|urlhaus
 nextgenmparivahan.qpon:threatfox:85|urlhaus
 nextgenmparivahannn.pages.dev:threatfox:95
+nextgenmpariwahan.pages.dev:threatfox:95|urlhaus
 nextlevelagency.com:urlhaus
+nextstephr.com:threatfox:100
 nexuismods.com:urlhaus
 nfc-files.pages.dev:urlhaus
 nhfchurch.screenconnect.com:urlhaus
@@ -1610,7 +1604,6 @@ oauth.netbridge.puerdi.com:urlhaus
 object.imagingdivinely.cc:threatfox:100
 oc2.beton889.org:threatfox:100
 ocean8.tattoo:threatfox:100
-oceanus.li:threatfox:90
 odinclient.com:urlhaus
 odinclient.net:urlhaus
 oeirn.top:urlhaus
@@ -1655,7 +1648,6 @@ outdoormeta.com:threatfox:90
 outline-willow.com:urlhaus
 p.firstnet.si:threatfox:80
 p.met29.org:threatfox:100
-p1.bejototto.org:threatfox:100
 p7.betslot2.org:threatfox:100
 p7zgn7ykqtdcg62z4mic7f6a4l5m7z6rvyruoml2h6cbj2yq73t4i3yd.onion:threatfox:100
 pais.edu.py:threatfox:90
@@ -1664,7 +1656,6 @@ pamea.eu:threatfox:90
 panelc.iwillberich.cfd:urlhaus
 papelmojado.fr:threatfox:90
 paradoxclient.xyz:urlhaus
-part.bentojackpot.shop:threatfox:75
 pasitopasito.work:threatfox:75
 paulrandall.co.uk:threatfox:90
 pawrangers.com:threatfox:100
@@ -1702,6 +1693,7 @@ poetimelessjewelcalculator.com:threatfox:100
 pogrebalen-transport.eu:threatfox:100
 point.matericofhal.rest:threatfox:90
 polyaris-beta.com:urlhaus
+pomf2.lain.la:threatfox:95
 ponyvps.online:urlhaus
 por1u5qs.killsect.co.uk:threatfox:100
 portal.stopcapelligrigi.com:urlhaus
@@ -1713,6 +1705,7 @@ posts.lichboltfactory.com:threatfox:90
 postu.cloud:urlhaus
 pounddose.top:urlhaus
 pp.bengawanjp88.org:threatfox:100
+pp7.big5loto.org:threatfox:100
 pr.bento124.net:threatfox:100
 prco100.click:threatfox:100
 premiosonline.click:threatfox:75
@@ -1832,7 +1825,6 @@ reefrapids4241.vercel.app:urlhaus
 refund-nts-hometax.wuaze.com:urlhaus
 relay.coral-86.eu.org:threatfox:90
 relay.lightsquare.website:threatfox:100
-relay.robertsonins.co:threatfox:75
 relay.rolmasrong.online:urlhaus
 release-activation.cc:urlhaus
 release-activation.sbs:urlhaus
@@ -1841,7 +1833,6 @@ remont-himki.com:threatfox:100
 remote.apcsolutions.tech:urlhaus
 render-96.com:urlhaus
 rentalsonguam.com:threatfox:100
-report.changeme.com:threatfox:95
 res.stackra.io:urlhaus
 res2.topkitss.icu:urlhaus
 research.naaf.tech:threatfox:80
@@ -1861,6 +1852,7 @@ rishade.pro:threatfox:100|urlhaus
 rksxtktwok.com:threatfox:75
 rmdschoolandcollege.com:threatfox:75
 rmp.computer:urlhaus
+ro-gold.com:threatfox:100
 ro-shade.lol:urlhaus
 ro-shade.top:urlhaus
 robinmack.com:threatfox:90
@@ -1889,14 +1881,12 @@ roshaders.cc:urlhaus
 royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev:urlhaus
 rpc.mevblocker.io:threatfox:75
 rscode.dev:urlhaus
-rt.pornhub.com:threatfox:95
 run.gerhodd.com:urlhaus
 runelite.ch:urlhaus
 runeliteplus.net:urlhaus
 runewild.org:urlhaus
 rw.berlian989.org:threatfox:100
 ryanmanns.com:threatfox:100
-s.bejototto.org:threatfox:100
 s.betslot2.org:threatfox:100
 s.bettambak.org:threatfox:100
 s.msf77.org:threatfox:100
@@ -1943,12 +1933,12 @@ sear-baustoffe.de:urlhaus
 sear-metall.de:urlhaus
 sear-recycling.de:urlhaus
 sear-stahl.de:urlhaus
-searchtag.top:threatfox:80
 secure-webrez.com:urlhaus
 securefileproof.date:urlhaus
 sedaluxo.com:threatfox:75
 sejuris.com.br:threatfox:90
 seleniteatrium.org:urlhaus
+sellingtheemirates.tv:threatfox:75
 semei-city.club:threatfox:75
 sendit.sh:urlhaus
 seoul-city.club:threatfox:75
@@ -1961,11 +1951,13 @@ serverlinux24.org:urlhaus
 servoxs.com:urlhaus
 setorderta.rest:urlhaus
 setup31.gerhodd.com:urlhaus
+setuptool.cc:urlhaus
 sh-mylike.com:urlhaus
 shaderzne.b-cdn.net:urlhaus
 shaderzone.org:urlhaus
 shandysip.com:urlhaus
 shanxisaide.com:urlhaus
+shbetq.com:urlhaus
 shelfmodes.com:urlhaus
 shenzhenzhuce.com:urlhaus
 shift.gerhodd.com:urlhaus
@@ -1974,7 +1966,6 @@ shiny-morning-e2c1.firma2.workers.dev:urlhaus
 shortad.net:threatfox:75
 show.shield-wins.online:threatfox:80
 shrill-wind-e5c0.titushoustonuseh.workers.dev:threatfox:75
-shwe5.com:urlhaus
 siebercomputerconsulting.com:threatfox:90
 sierra.gerhodd.com:urlhaus
 sifgoq68.hsscars.co.uk:threatfox:100
@@ -2000,6 +1991,7 @@ siwinmax.com:threatfox:100
 sjtvc604.mancomunidadbajoandarax.org:threatfox:100
 sk.beka200.org:threatfox:100
 skaniostrasos.lt:threatfox:90
+skroc.pl:urlhaus
 skyblock-addons.com:urlhaus
 skyblock-addons.org:urlhaus
 skyblock-extras.org:urlhaus
@@ -2014,6 +2006,7 @@ skyhanni.st:urlhaus
 skyocean.lol:urlhaus
 slatebetweenguide.github.io:urlhaus
 slotsensi138.com:threatfox:100
+smafg.sch.id:threatfox:100
 smrtmall.com:threatfox:90
 snailcache.website:threatfox:75
 snoopdodging.work:threatfox:75
@@ -2021,6 +2014,7 @@ so.bets808.org:threatfox:100
 societes-tunisie.avis-pros.com:threatfox:90
 soft-place.top:urlhaus
 soft.specialcraftbox.com:threatfox:75
+soikeo247.com:threatfox:75
 soiplast.com:threatfox:90
 solar.gerhodd.com:urlhaus
 solidapi.icu:urlhaus
@@ -2037,6 +2031,8 @@ sosoa1.fixiow.icu:urlhaus
 sosoa2.fixiow.icu:urlhaus
 sosoa3.fixiow.icu:urlhaus
 soundworkshearing.screenconnect.com:urlhaus
+southamericatravelspecialist.com:threatfox:75
+southrblx.com:threatfox:100
 spaceware.to:urlhaus
 sparise.co.jp:threatfox:100
 spark.gerhodd.com:urlhaus
@@ -2125,6 +2121,7 @@ t.me:threatfox:100
 t.mnd58.org:threatfox:100
 t.msf77.org:threatfox:100
 t3d97fa83.task.t1.ghost-relay.net:threatfox:80
+t4.betpaus138.org:threatfox:100
 t782b9fcc.task.t1.ghost-relay.net:threatfox:80
 t9894441e.task.t1.ghost-relay.net:threatfox:80
 t9ign87d.nevillroadinfant.co.uk:threatfox:100
@@ -2196,6 +2193,7 @@ token-tactics.tech:urlhaus
 tokenrelay.pro:urlhaus
 tokukago.jp:threatfox:80
 tom.maazahmed.com:threatfox:75
+toolix.me:urlhaus
 toolkit-donwload-app.rest:urlhaus
 tools.bombay.st:urlhaus
 tools.lumma.cy:urlhaus
@@ -2223,7 +2221,6 @@ trungtamkdpt.vn:threatfox:90
 tt.belandafc.org:threatfox:100
 tubelaslkkshwr.club:threatfox:75
 tubularservices.com:urlhaus
-tuningshop-pree.at:threatfox:75
 tunnel-activation.cc:urlhaus
 tunnel-enable.sbs:urlhaus
 tunnel-gateway.cfd:urlhaus
@@ -2233,7 +2230,6 @@ tunnel-release.cc:urlhaus
 tunnel-release.lol:urlhaus
 tunnel-release.sbs:urlhaus
 tupsvps.site:urlhaus
-turfchokehold.info:threatfox:80
 twenlesx.fixlow.shop:urlhaus
 twentytwen.fixlow.shop:urlhaus
 txp.fixlow.shop:urlhaus
@@ -2263,6 +2259,7 @@ ukrainian-queens.com:threatfox:100|urlhaus
 un.belgia88.org:threatfox:100
 un.bengawan87.org:threatfox:100
 unim.uz:threatfox:100
+unishade.cc:threatfox:100
 unlock-tool.cc:urlhaus
 unlock-tools.org:urlhaus
 unlocktool.click:urlhaus
@@ -2283,7 +2280,6 @@ uy.mlb8.org:threatfox:100
 uy1b07bn.lordnking.com:threatfox:100
 v.bengawan87.org:threatfox:100
 v.bento124.net:threatfox:100
-v.lux12.net:threatfox:100
 v.md386.org:threatfox:100
 v.mdn68.org:threatfox:100
 v0u5ddjx.nellyelliott.co.uk:threatfox:100
@@ -2320,6 +2316,7 @@ vergabe-zentral.de:urlhaus
 vergabeportal-bund.de:urlhaus
 versalint.com:threatfox:75
 vgfgfttfyug76567877655.cfd:urlhaus
+vh.big5loto.org:threatfox:100
 videoavarii17-sbs.pages.dev:urlhaus
 videoavarii17.sbs:urlhaus
 viewmparivahaninfo.help:threatfox:95
@@ -2329,7 +2326,6 @@ virgendelapobreza.com:threatfox:100
 vishn-yas.mom:threatfox:75
 vishneviyjazz.ru:threatfox:75
 visokiywkaf.ru:threatfox:75
-vml.bdy108.org:threatfox:100
 vorza.top:urlhaus
 voxuv.com:urlhaus
 vpn-online-free-click.pages.dev:urlhaus
@@ -2410,11 +2406,11 @@ www.bel-export.com:threatfox:90
 www.biyesheji123.com:urlhaus
 www.blishop.ch:threatfox:90
 www.bm99zq.net:threatfox:75
-www.bollywoodbistro.fr:threatfox:90
 www.bookbroker.ca:threatfox:90
 www.bowlgraphics.com.au:threatfox:90
 www.brazilianjusticeconnection.com:threatfox:90
 www.casasbeirario.com.br:threatfox:90
+www.chivor.de:threatfox:100
 www.cityconnect.com.br:threatfox:90
 www.config-set.online:urlhaus
 www.config-test.online:urlhaus
@@ -2446,6 +2442,7 @@ www.itchy.fr:threatfox:90
 www.kadagile.org:threatfox:90
 www.kanzleikotz.de:urlhaus
 www.kommunal-vergabe.de:urlhaus
+www.krekuged.com:threatfox:100
 www.krungsriv1.com:threatfox:90|urlhaus
 www.leberousse.ch:threatfox:90
 www.lightcord.net:urlhaus
@@ -2477,6 +2474,7 @@ www.sear-stahl.de:urlhaus
 www.snowdoniagin.com:threatfox:90
 www.stagedance.eu:threatfox:100
 www.streamtvpp.net:threatfox:80
+www.successfulfathering.com:threatfox:100
 www.synonym.be:threatfox:90
 www.tecnoincol.com.co:threatfox:90
 www.tensealservices.com:urlhaus
@@ -2486,8 +2484,6 @@ www.trmi25t.com:urlhaus
 www.unlinedsound.com:urlhaus
 www.unoplaytogether.com:urlhaus
 www.urbimar.cl:threatfox:90
-www.useragentstring.com:threatfox:95
-www.velkacenamohelnice.cz:threatfox:75
 www.vergabe-zentral.de:urlhaus
 www.vertigoedizioni.blog:threatfox:100
 www.viabogados.com:urlhaus
@@ -2508,7 +2504,6 @@ x4t.beta180.org:threatfox:100
 x5.mlb8.org:threatfox:100
 x9n9.waps-pggaming.com:threatfox:75
 xaerosminimap.com:urlhaus
-xcblrqx7.hurricanewoodwork.com:threatfox:100
 xeno-executor.com:urlhaus
 xenodownload.lol:urlhaus
 xfer.micasoft.co:urlhaus
@@ -2542,6 +2537,7 @@ yiwvywwuxkaz.github.io:urlhaus
 yn.betung4d.org:threatfox:100
 yono7777.com:threatfox:90
 yookuytyb.vip:threatfox:75
+youtb5st.top:threatfox:100
 yprius.co:threatfox:100
 yr.betogel168.xyz:threatfox:100
 yrokistorii.ru:threatfox:75
@@ -2571,11 +2567,9 @@ zergoboing.website:threatfox:75
 zetaiavia.website:threatfox:75
 zf.benkel69.com:threatfox:75
 zidongdazi.pages.dev:urlhaus
-zingotext.pages.dev:urlhaus
 zm.bekeltoto.org:threatfox:100
 zone21.gerhodd.com:urlhaus
 zonxh.shop:threatfox:100
-zopopotit.website:threatfox:75
 zorvix.cc:threatfox:75
 zp.beribu168.org:threatfox:100
 zs.betsport77.net:threatfox:100

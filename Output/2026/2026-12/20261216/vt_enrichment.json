@@ -1,5 +1,59 @@
 [
   {
+    "hash": "2b2516b1ebe4cae9816d0199508232186422c0fc0b52d27c9a1492cdbe6ac134",
+    "found": true,
+    "malicious": 43,
+    "suspicious": 0,
+    "undetected": 20,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "29447a8f860d4c2593ee7ae6d1701fe93b16dec64f44ed26d47f2f797180ec8c",
+    "found": true,
+    "malicious": 37,
+    "suspicious": 0,
+    "undetected": 18,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "9ea39051ebad3a223e1700282b35a6c7cf962f1e478bd04a24b2091d65833517",
+    "found": true,
+    "malicious": 42,
+    "suspicious": 0,
+    "undetected": 18,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "48f07652abed27f76fa4c1217f7b8ec4e60ae04e3d183a4bf03b583449197c31",
+    "found": true,
+    "malicious": 11,
+    "suspicious": 0,
+    "undetected": 52,
+    "label": "trojan.linkdoor/vo1d",
+    "threatfox_malware": "vo1d"
+  },
+  {
+    "hash": "2a23db4e3bd3f5cfd0a91b918be3777fc4a73c3e050021d68f2fd4272315f4bb",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 49,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "ab80d18a50eb67ea47c133aaf178a014bb7075832bd14ac8afa31b916a217f8d",
+    "found": true,
+    "malicious": 5,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "trojan.alien/filerepmalware",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
     "hash": "445906627dd768de830a5ed73995f2b62c039ae3705ee031b3aa0f4ccfea0a80",
     "found": false,
     "malicious": 0,
@@ -15,24 +69,6 @@
     "suspicious": 0,
     "undetected": 0,
     "label": "",
-    "threatfox_malware": "Unknown malware"
-  },
-  {
-    "hash": "ab80d18a50eb67ea47c133aaf178a014bb7075832bd14ac8afa31b916a217f8d",
-    "found": true,
-    "malicious": 1,
-    "suspicious": 0,
-    "undetected": 63,
-    "label": "",
-    "threatfox_malware": "Unknown malware"
-  },
-  {
-    "hash": "2a23db4e3bd3f5cfd0a91b918be3777fc4a73c3e050021d68f2fd4272315f4bb",
-    "found": true,
-    "malicious": 2,
-    "suspicious": 0,
-    "undetected": 49,
-    "label": "trojan.",
     "threatfox_malware": "Unknown malware"
   },
   {
@@ -54,20 +90,11 @@
     "threatfox_malware": "Unknown malware"
   },
   {
-    "hash": "48f07652abed27f76fa4c1217f7b8ec4e60ae04e3d183a4bf03b583449197c31",
-    "found": true,
-    "malicious": 11,
-    "suspicious": 0,
-    "undetected": 52,
-    "label": "trojan.linkdoor/vo1d",
-    "threatfox_malware": "vo1d"
-  },
-  {
     "hash": "a86bcde9d95f1eb5343b323e1443b6dd2288936b26550fc18788f57431983f3c",
     "found": true,
-    "malicious": 55,
+    "malicious": 59,
     "suspicious": 0,
-    "undetected": 14,
+    "undetected": 9,
     "label": "trojan.asyncrat/msil",
     "threatfox_malware": "AsyncRAT"
   },
@@ -145,33 +172,6 @@
   },
   {
     "hash": "2577844c51b88e675b16e724f38ecf196882408f1ff75611550be2491bc86712",
-    "found": false,
-    "malicious": 0,
-    "suspicious": 0,
-    "undetected": 0,
-    "label": "",
-    "threatfox_malware": "Unknown malware"
-  },
-  {
-    "hash": "20c7739796423b65387a2a27fb84e94ece860ff74233d5012c66c25884bf7099",
-    "found": false,
-    "malicious": 0,
-    "suspicious": 0,
-    "undetected": 0,
-    "label": "",
-    "threatfox_malware": "Unknown malware"
-  },
-  {
-    "hash": "1e76f0a5e05235a8ae07cb73df6b005ef0728116f1110b3d122da730e18ea862",
-    "found": false,
-    "malicious": 0,
-    "suspicious": 0,
-    "undetected": 0,
-    "label": "",
-    "threatfox_malware": "Unknown malware"
-  },
-  {
-    "hash": "0a2f491f21b0e055f2d6ed6ccc49bd1922abdc85d9f2dd4e16870d98b8115252",
     "found": false,
     "malicious": 0,
     "suspicious": 0,
