@@ -123,6 +123,24 @@ echo "IPs: $(wc -l < malicious-ips.txt)"
 echo "Domains: $(wc -l < malicious-domains.txt)"
 echo "Hashes: $(wc -l < malicious-hashes.txt)"
 
+echo "=== IP tiers (per-source split, confidence, TTL) ==="
+# Splits the IP feeds by source, scores every IP and ages it out on a
+# per-source TTL (see IP_TIERS.md). Writes malicious-ips-{high,medium,low}.txt,
+# ip-sources/*.txt and ip_tiers_summary.json; state/ip_state.tsv carries the
+# TTL clock between runs. Only the HIGH tier is meant for Wazuh.
+# Missing feed files are skipped by the script itself. A crash here must not
+# block the existing lists: keep yesterday's tier files and carry on.
+python3 ip_tiers.py \
+    --ipsum   "$LATEST_DIR/top_malicious.txt" \
+    --feodo   "$LATEST_DIR/feodo_tracker.txt" \
+    --urlhaus "$LATEST_DIR/urlhaus.csv" \
+    ${TF:+--threatfox "$TF"} \
+    --allow   infra_allow.txt \
+    --state   state/ip_state.tsv \
+    --out-dir . \
+  || echo "[!] ip_tiers.py failed - keeping previous tier files"
+[ -f malicious-ips-high.txt ] && echo "IPs (high tier): $(wc -l < malicious-ips-high.txt)"
+
 echo "=== Sanity check before pushing ==="
 # A list that is EMPTY, or collapsed to a tiny fraction of its previous size,
 # almost always means an upstream feed broke (410, auth expired, format
@@ -177,6 +195,10 @@ check_list() {
 check_list "malicious-ips"      malicious-ips.txt
 check_list "malicious-domains"  malicious-domains.txt
 check_list "malicious-hashes"   malicious-hashes.txt
+# The high tier is what Wazuh rule 100100 will load: same guard, same rules.
+if [ -f malicious-ips-high.txt ]; then
+  check_list "malicious-ips-high" malicious-ips-high.txt
+fi
 
 echo "=== VirusTotal enrichment ==="
 python3 vt_enrich.py
@@ -195,7 +217,10 @@ python3 prune_output.py
 echo "=== Generating checksums (for the Wazuh puller) ==="
 # The manager-side wazuh_pull_lists.sh verifies these before installing -
 # anything modified between GitHub and the manager is rejected.
-sha256sum malicious-ips.txt malicious-domains.txt malicious-hashes.txt > checksums.sha256
+LISTS="malicious-ips.txt malicious-domains.txt malicious-hashes.txt"
+[ -f malicious-ips-high.txt ] && LISTS="$LISTS malicious-ips-high.txt"
+# shellcheck disable=SC2086
+sha256sum $LISTS > checksums.sha256
 cat checksums.sha256
 
 echo "=== Build stage done ==="

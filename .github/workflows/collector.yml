@@ -80,6 +80,12 @@ jobs:
           # The sidecar only exists after the first healthy ThreatFox day; a
           # bare `git add` of a missing path exits non-zero and fails the step.
           [ -f threatfox-domains.txt ] && git add threatfox-domains.txt || true
+          # IP tiers (ip_tiers.py): the state file MUST be committed - the
+          # runner starts empty, and without it no TTL ever carries over.
+          for f in state/ip_state.tsv ip-sources ip_tiers_summary.json \
+                   malicious-ips-high.txt malicious-ips-medium.txt malicious-ips-low.txt; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
           git commit -m "Daily IOC update $(date +%Y-%m-%d)" || echo "No changes to commit"
           git push
 
