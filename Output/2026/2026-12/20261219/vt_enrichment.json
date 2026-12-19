@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "12be8d52bddb2c9104987ea3a70bf97749360839dab740db6c70e6b48083553b",
+    "found": true,
+    "malicious": 15,
+    "suspicious": 0,
+    "undetected": 50,
+    "label": "trojan.java/abapplication",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "750a5264a49bb5a888e73948b4fa43cfe703faed38c92a82e4c9c42e5a9844b7",
+    "found": true,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 63,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "f30f96e1a18836f418eb3ccd2b010249d7a6467e0811f12fb07aa5bb4bfbf651",
+    "found": true,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 57,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "582ecfab306f6f9d93967dd382f363a3157dd4da3ad74b43e65487ee3625ede4",
+    "found": true,
+    "malicious": 7,
+    "suspicious": 0,
+    "undetected": 57,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "c3d1f3c9f26a3e1232c77d0694a9cf499bea1a27ae59b120569576973caedf47",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "e3244be1b9a1a41c0af965484f445607f727d81bbeeb1a1b3eb2f84499da0ef3",
+    "found": true,
+    "malicious": 27,
+    "suspicious": 0,
+    "undetected": 34,
+    "label": "trojan.multiverze/usbllh26",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "df7c7e58e37ace19da0c1cff27ce73d1a5f199db089e37d7fb5ba8320def4603",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "trojan.iotbotnetdropper",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "1c7ff41e6a012c26559bdee271f95fd4db1f01b45f68105ae716b23e1b048d06",
+    "found": true,
+    "malicious": 1,
+    "suspicious": 0,
+    "undetected": 63,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "facc5d37f7c4184e3e55af7a2aea4000ebffcbfeacfb19b00dab4db324a09fe8",
+    "found": true,
+    "malicious": 14,
+    "suspicious": 0,
+    "undetected": 42,
+    "label": "trojan.abtrojan/hhlhsk",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "588cbae64ca23f5c097036dee2f027a18bf8bc373a1116b035ed73798c094634",
+    "found": true,
+    "malicious": 4,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "downloader.",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "52aaca210f04fe41fdf373a16aac8fb21faadaef1547f0b352e100409c36cf0a",
+    "found": true,
+    "malicious": 24,
+    "suspicious": 0,
+    "undetected": 38,
+    "label": "trojan.abtrojan/bu7yoclmpac",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "70a4c6365bfa0b97e1353494c3c6e242577ccc55d6f9863dec65580af257c501",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "221153ef8347a28332490316cb897d4c32c722acb9fc744f40c401835566b9f1",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "23ffb6ddc972b1543f01f1f867c1c63bf15056f0b35ab7c3234eb9d76d237529",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "d28cc389be241bab35052b7e033468bf720ee9ab53db2495c2ce1ff0d97c3fc8",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "ed4e1ae6749b0e25f6f5b845b79f9b7888e08b411eb0140b8f1230ba6a0d5a88",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "32d14334380ebdae4c780250f047ca3f6f7c9235b4e6a7b4c5627413e999b5f1",
+    "found": true,
+    "malicious": 12,
+    "suspicious": 0,
+    "undetected": 52,
+    "label": "trojan.argm/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "31a1b343b1049b8df0ae8f94f8e4940724dbcd5f5ee1831bf7fb4576f96fbeec",
+    "found": true,
+    "malicious": 13,
+    "suspicious": 0,
+    "undetected": 45,
+    "label": "dropper.argm/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "224dda9cc7fcd6f6531dff8cf735904216cd44704746e9c0f3b188f136b8a01b",
+    "found": true,
+    "malicious": 12,
+    "suspicious": 0,
+    "undetected": 52,
+    "label": "trojan.argm/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "2484a84d4f8f5994803d7d3666a8b68c18e62dcccfbae832168efeb20295093a",
+    "found": true,
+    "malicious": 12,
+    "suspicious": 0,
+    "undetected": 49,
+    "label": "trojan.argm/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  }
+]
