@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "40f2c339d940a762614162d38384262a3c5f0a1ad0897b2ea4f8ff8166c937b0",
+    "found": true,
+    "malicious": 13,
+    "suspicious": 0,
+    "undetected": 53,
+    "label": "dropper.dvmap/origin",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "e339ee6dc7c2d6201b57c06934a550431701bcb29602f6d7a22377f11ba8728c",
+    "found": true,
+    "malicious": 35,
+    "suspicious": 0,
+    "undetected": 27,
+    "label": "trojan.mirai/miraidown",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "10b81328f214c25913b417378749f774bd3f454ac036c3b6a519e36490513272",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "RevStealer"
+  },
+  {
+    "hash": "bdbf5d05c9b2b1778874725a3d0d81c6b88a6ed232f99243cbfedb6c8fc79fbd",
+    "found": true,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 62,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "bf26a733c0872b466c6ecbfcfad8dcd3a080cff479977dd9c2fa46c4c724b3ac",
+    "found": true,
+    "malicious": 9,
+    "suspicious": 0,
+    "undetected": 60,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "d7092e31895c4a0b89a8090c88f6afe5c276ad8faff8e15402f9bf8a56134e73",
+    "found": true,
+    "malicious": 9,
+    "suspicious": 0,
+    "undetected": 53,
+    "label": "trojan.alien/stratumrivalkiller",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "fe44031ed570c6819bbd90b37e13003f7715c5f20f35707f6e3687625b1f84ed",
+    "found": true,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 61,
+    "label": "",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "ab68d593a41632be8eb739ffe944653bdf3f5d17757cea9abc5dc37c4d651cd3",
+    "found": true,
+    "malicious": 9,
+    "suspicious": 0,
+    "undetected": 53,
+    "label": "trojan.sonbokli",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "6a67be6f4dbecb4ba163b8cb69be433550f46bd71a4ba6536b4d76ce42bf4df7",
+    "found": true,
+    "malicious": 3,
+    "suspicious": 0,
+    "undetected": 58,
+    "label": "trojan.etherrat/malscript",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "c27d565435f9c211f392362942a47c6b697cce6675c57eef13e4f501cbd77bc6",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 55,
+    "label": "trojan.etherrat/malscript",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "af9a331bffb24eae1fa78813dff6a0995e159c1feee44cc86cd5553a2e1d13d7",
+    "found": true,
+    "malicious": 3,
+    "suspicious": 0,
+    "undetected": 60,
+    "label": "trojan.ddos",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "7bb5466177244f3ae1827547146c8df0209c33b269f7ac9ac90be4bf82eb242e",
+    "found": true,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 61,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "fe9ff966d8a0058232492d4b19505910207e912a054ffad91e068dfea993a9e3",
+    "found": true,
+    "malicious": 15,
+    "suspicious": 0,
+    "undetected": 46,
+    "label": "trojan.shell/maloader",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "16775152f6cdd79e740cfc2c56a4e10c547759de0271dbe3f5528f070de6c2b4",
+    "found": true,
+    "malicious": 5,
+    "suspicious": 0,
+    "undetected": 57,
+    "label": "trojan.ddos",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "43539accf68d5bfd66d8f38746fc4d58326afefc4d3a907cbb3368f711fcabe9",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown Stealer"
+  },
+  {
+    "hash": "884b61366cd713cf56428f0af6a07242d9b43ffc406b2d4d43514195c5773c2f",
+    "found": true,
+    "malicious": 22,
+    "suspicious": 0,
+    "undetected": 31,
+    "label": "trojan.boxter/remoteshell",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "dfab3d047ebcd7e4583f8b15fd483a66dbb87e6984539daebfedd0a369489536",
+    "found": true,
+    "malicious": 28,
+    "suspicious": 0,
+    "undetected": 34,
+    "label": "trojan.mirai/miraidown",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "17e2311b8f60d40100fb4af4bf2593b696dbfea7239153296529c357ee11fa42",
+    "found": true,
+    "malicious": 34,
+    "suspicious": 0,
+    "undetected": 35,
+    "label": "trojan.heur3/usblko26",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "e9a80c08a9985c2f28097017d33f2463c28af76451c65379096ef414b219484c",
+    "found": true,
+    "malicious": 7,
+    "suspicious": 0,
+    "undetected": 57,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "0538eb092fde8827fc327d1ac6f166608fbea4bd929c9f6e6f690996a5f01b56",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Mirai"
+  }
+]
