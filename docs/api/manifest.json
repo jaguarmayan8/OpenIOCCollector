@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T10:23:00+00:00",
-  "data_date": "2026-12-20",
+  "generated_at": "2026-12-21T12:12:17+00:00",
+  "data_date": "2026-12-21",
   "counts": {
-    "ips": 158981,
-    "domains": 3505,
-    "hashes": 3338,
-    "published": 165824
+    "ips": 160146,
+    "domains": 3596,
+    "hashes": 2689,
+    "published": 166431
   },
-  "raw_entries": 354997,
+  "raw_entries": 361613,
   "feeds": [
     {
       "name": "ssl_blacklist.csv",
@@ -23,48 +23,48 @@
     {
       "name": "top_malicious.txt",
       "status": "ok",
-      "detail": "2444.9 KB | ~154125 entries"
+      "detail": "2460.9 KB | ~155242 entries"
     },
     {
       "name": "urlhaus.csv",
       "status": "ok",
-      "detail": "43747.4 KB | ~174331 entries"
+      "detail": "45416.2 KB | ~180732 entries"
     },
     {
       "name": "threatfox_recent.json",
       "status": "ok",
-      "detail": "11719.6 KB | ~15028 entries"
+      "detail": "11034.2 KB | ~14126 entries"
     },
     {
       "name": "malwarebazaar_recent.json",
       "status": "ok",
-      "detail": "132.0 KB | ~100 entries"
+      "detail": "134.4 KB | ~100 entries"
     }
   ],
   "feeds_with_data": 5,
   "feeds_total": 6,
   "churn": {
-    "date": "2026-12-20",
-    "entered": 20117,
-    "dropped": 17062
+    "date": "2026-12-21",
+    "entered": 19719,
+    "dropped": 19112
   },
   "files": {
     "malicious-ips.txt": {
-      "entries": 158981,
-      "bytes": 3253571,
-      "sha256": "5e56d334bda9d74bf5c90144aecfb60af6d0c0dceb9a0caf8f09e245ba148eb2",
+      "entries": 160146,
+      "bytes": 3275515,
+      "sha256": "cf0d12a8a399e0422b38322763878b26f5e8acacdf3ea70e2a076a0dc37df72c",
       "url": "https://raw.githubusercontent.com/jaguarmayan8/OpenIOCCollector/main/malicious-ips.txt"
     },
     "malicious-domains.txt": {
-      "entries": 3505,
-      "bytes": 124618,
-      "sha256": "e824ddd88b7374372913aa203a840a257fb8789c82734c60201f44560353c418",
+      "entries": 3596,
+      "bytes": 128117,
+      "sha256": "a73053bb91cf7ce514223eaf0f14472b6a13fc388152acae5b0d79fcdf629c51",
       "url": "https://raw.githubusercontent.com/jaguarmayan8/OpenIOCCollector/main/malicious-domains.txt"
     },
     "malicious-hashes.txt": {
-      "entries": 3338,
-      "bytes": 246677,
-      "sha256": "53dd5155fb46001642cfac5bebd0f1fbd3b204e0db49ca7a8bb32b2a55a60033",
+      "entries": 2689,
+      "bytes": 192393,
+      "sha256": "5d131867d3a901f6432fc4275ffcc2e8e383a39b9965880fb617036319b893b6",
       "url": "https://raw.githubusercontent.com/jaguarmayan8/OpenIOCCollector/main/malicious-hashes.txt"
     }
   },
