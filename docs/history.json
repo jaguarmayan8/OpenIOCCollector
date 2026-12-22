@@ -1277,5 +1277,17 @@
 "feeds_total": 6,
 "new": 19719,
 "dropped": 19112
+},
+{
+"date": "2026-12-22",
+"ips": 162275,
+"domains": 3723,
+"hashes": 2247,
+"published": 168245,
+"raw": 373412,
+"feeds_with_data": 5,
+"feeds_total": 6,
+"new": 20764,
+"dropped": 18950
 }
 ]

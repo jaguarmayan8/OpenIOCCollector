@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "f0ffc8d66496e3c303687578baf60b403f5d566ce71414261881dac5f8302b28",
+    "found": true,
+    "malicious": 3,
+    "suspicious": 0,
+    "undetected": 58,
+    "label": "msil",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "83ace6f5dc94fa4795116d8ca9abddc3b8977048f0f70c828f99c9b7235ef389",
+    "found": true,
+    "malicious": 44,
+    "suspicious": 0,
+    "undetected": 22,
+    "label": "trojan.msil/tiny",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520",
+    "found": true,
+    "malicious": 40,
+    "suspicious": 0,
+    "undetected": 25,
+    "label": "trojan.stealer/knotweed",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211",
+    "found": true,
+    "malicious": 43,
+    "suspicious": 0,
+    "undetected": 27,
+    "label": "trojan.ulise/bypassuac",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "040aa114edb0380dc480867ccd81a762f9547270efa15315a3dba12e35e11a28",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "50f3eae12f8813bfb17040a06f81cd44233e7a8bb219dfbb488f7ce22564c504",
+    "found": true,
+    "malicious": 19,
+    "suspicious": 0,
+    "undetected": 45,
+    "label": "trojan.amos/infostl",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "c73a434064deacf2e51a13667f853a22b94620f192fc322f512ae745a9dc83da",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 63,
+    "label": "trojan.tinyhttpstager",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "b8615e053aa14736257f9917b4e3218c1a6af6ff563299a2afbd3fcf1f737890",
+    "found": true,
+    "malicious": 21,
+    "suspicious": 0,
+    "undetected": 46,
+    "label": "trojan.rewardsteal/ag1584017",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "259290bdf6747509c47e79fa4162e72299dda09fe09aaa213fa510c665bac0b7",
+    "found": true,
+    "malicious": 66,
+    "suspicious": 0,
+    "undetected": 5,
+    "label": "ransomware.wanna/wannacry",
+    "threatfox_malware": "WannaCryptor"
+  },
+  {
+    "hash": "4a83e8d79e80564be2c1082a427016b94e115cef6aec335b9015cca79a5d7456",
+    "found": true,
+    "malicious": 42,
+    "suspicious": 0,
+    "undetected": 26,
+    "label": "trojan.clipbanker/schoolboy",
+    "threatfox_malware": "Phantom Stealer"
+  },
+  {
+    "hash": "c49e17ec4a507655ed5d1fee38d19a6c2792150d0bf55e39d28d48e811016211",
+    "found": true,
+    "malicious": 1,
+    "suspicious": 0,
+    "undetected": 61,
+    "label": "trojan.flooder",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "869af4c6a9d85741f7720265ec0f6547a3d9078cc432b9c7dfdb2ba1c4a65a6d",
+    "found": true,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 64,
+    "label": "",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "39baee281798c97f278a2073dc6c8a927c3cafa5d59283b9ea5d687f982bab66",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "1299613cd50b2930aa21ed867a4391606be1bcb6fd19fab40965a66ca689f9ca",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "187d4767c1492c66d24388ebad24bb21401b6188693363114c80de198f8abc2b",
+    "found": true,
+    "malicious": 5,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "hacktool.agentlinux/appl",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "6ad46cf47e607149a5fd96c0eb5907e1783927b47067afebeddaf1db22204374",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "trojan.iotbotnetdropper",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "0fcc726272f5acd84cf5e23b426ad16a1ccefff3aaff762045c37a4ee3487445",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 62,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "39b0603c96f27ddf3f5a715947513fd4dc411679ac0b373466eeec6fbf65363d",
+    "found": true,
+    "malicious": 1,
+    "suspicious": 0,
+    "undetected": 63,
+    "label": "trojan.mirai",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "c84615bfca83ebf85c4e48ee2ded23841046f5eaeaab7867d9b601961d6efdf0",
+    "found": true,
+    "malicious": 18,
+    "suspicious": 0,
+    "undetected": 51,
+    "label": "hacktool.connectwise/connectwisecontrol",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "047789a2bfe09197bc3b8023d0ac23f932fe20d7d4db49cfd3f39a96988348ac",
+    "found": true,
+    "malicious": 61,
+    "suspicious": 0,
+    "undetected": 9,
+    "label": "trojan.asyncrat/msil",
+    "threatfox_malware": "AsyncRAT"
+  }
+]
