@@ -29,6 +29,13 @@ for pair in "malicious-ips-high.txt:malicious-ips.txt" \
   [ "$old" -lt 100 ] || [ "$new" -ge $((old/2)) ] || { echo "$src shrank: $old -> $new"; exit 1; }
 done
 
+h() { sha256sum "$1" | cut -d' ' -f1; }
+{
+  echo "$(h malicious-ips-high.txt)  malicious-ips.txt"
+  echo "$(h malicious-domains.txt)  malicious-domains.txt"
+  echo "$(h malicious-hashes.txt)  malicious-hashes.txt"
+} > /root/checksums.sha256
+
 cp malicious-ips-high.txt /root/malicious-ips.txt
 cp malicious-domains.txt  /root/malicious-domains.txt
 cp malicious-hashes.txt   /root/malicious-hashes.txt
