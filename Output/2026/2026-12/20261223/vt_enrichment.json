@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "b9e1df0fb014affc2e77c45722c277b0154f0abf11c141c97e6f7da5c24b8dfd",
+    "found": true,
+    "malicious": 20,
+    "suspicious": 0,
+    "undetected": 45,
+    "label": "trojan.alien/iotbot",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "4c2bc214e31c87e273ca4446a9679c4d855d7ac87037c61bcb18c3418d14cedd",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "442c832547a2f744753cfa0e0062346ba630219061ae42967516ad5bcbf88a9b",
+    "found": true,
+    "malicious": 17,
+    "suspicious": 0,
+    "undetected": 47,
+    "label": "trojan.amos/infostl",
+    "threatfox_malware": "AMOS"
+  },
+  {
+    "hash": "50d963691b9d29ed74478e507d8799a1f0ce08c70622aa4530831c73e766ceb0",
+    "found": true,
+    "malicious": 10,
+    "suspicious": 0,
+    "undetected": 49,
+    "label": "trojan.pwtrick/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "80bfaf328c361526627ce6f370df01568b38a1b9986ec673db8ffd7362761575",
+    "found": true,
+    "malicious": 12,
+    "suspicious": 0,
+    "undetected": 53,
+    "label": "trojan.argm/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "293eb94c94f3ccc682289b69621062d9b9416fcb3a50e711e2825a95dfd61f0a",
+    "found": true,
+    "malicious": 29,
+    "suspicious": 0,
+    "undetected": 41,
+    "label": "hacktool.ligolo/hack",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "d6c99209df165e94bd51479f310fe2fd79133a89c5a8d4b1a080b43e85d9a9ba",
+    "found": true,
+    "malicious": 32,
+    "suspicious": 0,
+    "undetected": 38,
+    "label": "trojan.gorat/adaptixc2",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "c1d92c5093156cc2d8edc0128fc2433013e30688c27806ccc3d2e8aa491fa0c8",
+    "found": true,
+    "malicious": 12,
+    "suspicious": 0,
+    "undetected": 52,
+    "label": "trojan.argm/badpackfakeenc",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "eed2d0085ea418cdca35c11d8094d3edf2fc13c81560188b0edf27ac6c66728d",
+    "found": true,
+    "malicious": 60,
+    "suspicious": 0,
+    "undetected": 7,
+    "label": "trojan.wannacryptor/wanna",
+    "threatfox_malware": "WannaCryptor"
+  },
+  {
+    "hash": "57c48b04b4a3365cddaa2be758009060c4d978d0024ad64dd6b7829bb77c5c62",
+    "found": true,
+    "malicious": 59,
+    "suspicious": 0,
+    "undetected": 9,
+    "label": "trojan.msil/bladabindi",
+    "threatfox_malware": "NjRAT"
+  },
+  {
+    "hash": "06828589dd1f0b17384fb7bc11c37868bb0ccd7f4e356b2f5c004c6c585d6abe",
+    "found": true,
+    "malicious": 22,
+    "suspicious": 0,
+    "undetected": 42,
+    "label": "trojan.mirai/miraidownloader",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "37b0ca119174346e118de33441a48be80c6989cf588874fee3f29515a4659967",
+    "found": true,
+    "malicious": 29,
+    "suspicious": 0,
+    "undetected": 35,
+    "label": "trojan.multiverze/usbllj26",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "74637c9d629d4f549bd20e7a872458080e100c2dc047ee0fcedf1daecdf41c56",
+    "found": true,
+    "malicious": 29,
+    "suspicious": 0,
+    "undetected": 36,
+    "label": "trojan.mirai/miraidown",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "16c0c3346adffb7af9e48cad2834926fe781c0906a41b8ede737da2afa31835c",
+    "found": true,
+    "malicious": 22,
+    "suspicious": 0,
+    "undetected": 43,
+    "label": "trojan.mirai/miraidownloader",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "8c4c6f389c86e83d7df5a643cc25a7b848c05e09ace0cf3227b2c4668612751d",
+    "found": true,
+    "malicious": 25,
+    "suspicious": 0,
+    "undetected": 39,
+    "label": "trojan.mirai/miraidown",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "5d0e38015e6049f0f14abf43abb425e683f93bb9662d6f24645ca26441aa5e2b",
+    "found": true,
+    "malicious": 38,
+    "suspicious": 0,
+    "undetected": 26,
+    "label": "trojan.wingoobfusc/vsnw0cl26",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "767a775b98ca37c798842b86f1b00de041c48f09d188d8a55387c58be6473bf4",
+    "found": true,
+    "malicious": 1,
+    "suspicious": 0,
+    "undetected": 63,
+    "label": "trojan.tinyhttpstager",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "2c8e4e588362e45efc5d6976627a70aa14d1c00dd5964587334720c4d2fb1cc0",
+    "found": true,
+    "malicious": 42,
+    "suspicious": 0,
+    "undetected": 23,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "713f93f7adefbbb6e7acd87d5733678a48fc0e444f3a53d2b49241ee475a0246",
+    "found": true,
+    "malicious": 45,
+    "suspicious": 0,
+    "undetected": 20,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "7ac483a99966ed5116bd931a8b21cf0c0d69101f29cc60231fd95a4012eff287",
+    "found": true,
+    "malicious": 1,
+    "suspicious": 0,
+    "undetected": 62,
+    "label": "trojan.",
+    "threatfox_malware": "Unknown Loader"
+  }
+]

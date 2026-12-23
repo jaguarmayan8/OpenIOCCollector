@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "dropped": {
     "non_public": 10
   },
@@ -7,9 +7,9 @@
   "expired_observations": 0,
   "feed_ips_today": {
     "feodo": 5,
-    "ipsum": 157130,
-    "threatfox": 5232,
-    "urlhaus": 6938
+    "ipsum": 156132,
+    "threatfox": 5384,
+    "urlhaus": 7017
   },
   "feeds_read": [
     "feodo",
@@ -19,11 +19,11 @@
   ],
   "live_by_source": {
     "feodo": 5,
-    "ipsum": 229892,
-    "threatfox": 8240,
-    "urlhaus": 7976
+    "ipsum": 241344,
+    "threatfox": 8950,
+    "urlhaus": 8217
   },
-  "new_ips": 11497,
+  "new_ips": 12288,
   "thresholds": {
     "corroboration_bonus": 10,
     "high": 80,
@@ -35,8 +35,8 @@
     }
   },
   "tiers": {
-    "high": 4719,
-    "low": 209067,
-    "medium": 30723
+    "high": 4733,
+    "low": 219718,
+    "medium": 32346
   }
 }
