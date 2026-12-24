@@ -40,14 +40,6 @@
     </mitre>
   </rule>
 
-  <rule id="100111" level="12">
-    <if_sid>550,554</if_sid>
-    <list field="sha256" lookup="match_key">etc/lists/malicious-hashes</list>
-    <description>File with known malicious SHA256 hash detected (IOC feed)</description>
-    <mitre>
-      <id>T1204.002</id>
-    </mitre>
-  </rule>
 </group>
 
 <group name="local,lab,recon,">
@@ -57,5 +49,15 @@
     <mitre>
       <id>T1046</id>
     </mitre>
+  </rule>
+</group>
+
+<group name="local,ioc,pull,">
+  <rule id="100290" level="12">
+    <if_sid>1002</if_sid>
+    <program_name>ioc-pull</program_name>
+    <match>IOC_PULL_FAILURE</match>
+    <description>IOC feed update failed: check pull-ioc-lists.sh</description>
+    <group>threat_intel,</group>
   </rule>
 </group>

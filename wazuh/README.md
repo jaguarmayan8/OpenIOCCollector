@@ -9,17 +9,17 @@ This folder contains the integration pieces between the daily IOC feed and the W
 
 ## Current Integration Method
 
-- `scripts/pull-ioc-lists.sh` runs on the manager from cron (daily, 14:30). It pulls the latest checksummed CDB lists and restarts the manager only when something changed.
+- `scripts/pull-ioc-lists.sh` runs on the manager from root's cron (daily, 14:30). It pulls the latest checksummed CDB lists and restarts the manager only when something changed.
 - Rules in `rules/` match events against those lists.
 - If a pull fails, the script logs `IOC_PULL_FAILURE`, which triggers rule 100290.
 
 ## Folder Contents
 
-| Path       | Purpose                                         | Installs to                  |
-|------------|-------------------------------------------------|------------------------------|
-| `rules/`   | Custom Wazuh rules                              | `/var/ossec/etc/rules/`      |
-| `lists/`   | CDB lists or processed IOC feeds                | `/var/ossec/etc/lists/`      |
-| `scripts/` | `pull-ioc-lists.sh` (runs on the manager)       | `/usr/local/bin/`            |
+| Path       | Purpose                                    | Installs to               |
+|------------|--------------------------------------------|---------------------------|
+| `rules/`   | Custom Wazuh rules                         | `/var/ossec/etc/rules/`   |
+| `lists/`   | CDB lists or processed IOC feeds           | `/var/ossec/etc/lists/`   |
+| `scripts/` | `pull-ioc-lists.sh` (runs on the manager)  | `/usr/local/bin/`         |
 
 ## Install (on the Wazuh manager)
 
@@ -31,7 +31,7 @@ This folder contains the integration pieces between the daily IOC feed and the W
 
 Cron entry (root crontab):
 
-    30 14 * * * /usr/local/bin/pull-ioc-lists.sh
+    30 14 * * * /usr/local/bin/pull-ioc-lists.sh >> /var/log/pull-ioc-lists.log 2>&1
 
 ## Notes
 

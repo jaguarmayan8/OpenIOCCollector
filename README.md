@@ -106,7 +106,7 @@ Selected IOCs are converted into Wazuh CDB lists and used by custom rules:
 
 - Malicious IPs: rule `100100`
 - Malicious domains: rules `100101` / `100102`
-- Malicious hashes: rules `100110` / `100111`
+- Malicious hashes: rules `100110` / `99901`
 
 ### Pull, not push
 
