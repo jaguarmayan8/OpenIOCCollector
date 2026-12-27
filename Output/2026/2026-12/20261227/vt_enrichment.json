@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "8a29238ef597df9c34411e3524109546894b3cca67c2690f63c4fb53a433f4e3",
+    "found": true,
+    "malicious": 34,
+    "suspicious": 0,
+    "undetected": 31,
+    "label": "miner.applicationlinuxminer/crit",
+    "threatfox_malware": "XMRIG"
+  },
+  {
+    "hash": "7f2bdc015e32928d7d22edd586961d4af36d470c244fe61a193b6391ef3db36b",
+    "found": true,
+    "malicious": 21,
+    "suspicious": 0,
+    "undetected": 47,
+    "label": "trojan.misc/gencirc",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "49a7ac4c9cd4504b32a3bca2221ab64d0a16de6675bbaaa98fec63556c2534a8",
+    "found": true,
+    "malicious": 5,
+    "suspicious": 0,
+    "undetected": 60,
+    "label": "trojan.",
+    "threatfox_malware": "XMRIG"
+  },
+  {
+    "hash": "c1609172ef9258c782f99dbadcf7c6e9d7e0e932b4dd5b1e0fa610dd00b9b4cb",
+    "found": true,
+    "malicious": 41,
+    "suspicious": 0,
+    "undetected": 23,
+    "label": "trojan.powershell/abtrojan",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "bdb9aac46a7068da06924284f731ab942343334f24fc9aaa67ef4430d2b4b3de",
+    "found": true,
+    "malicious": 4,
+    "suspicious": 0,
+    "undetected": 61,
+    "label": "trojan.mirai/iotbotnet",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "e6acbe98140ca1648337bdb0644052b61c95d86436691ce55632bb71b46a93e2",
+    "found": true,
+    "malicious": 8,
+    "suspicious": 0,
+    "undetected": 57,
+    "label": "trojan.mirai/iotbotnet",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "a667d4f596cdfa125deda6714aa7e0e1242f52f70867997bfc0d21eed0a44ce0",
+    "found": true,
+    "malicious": 25,
+    "suspicious": 0,
+    "undetected": 20,
+    "label": "trojan.msil/pe04cav",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "97ab7451e8210f8671b077e03c72dddefbcdf2130918f1bf6b7f5188275d954b",
+    "found": true,
+    "malicious": 25,
+    "suspicious": 0,
+    "undetected": 43,
+    "label": "trojan.msil/egairtigado",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "3b3fdaff5f73cfe07063a2f06af416edc480cf9215602a87a8d2f044d646f5f8",
+    "found": true,
+    "malicious": 45,
+    "suspicious": 0,
+    "undetected": 24,
+    "label": "trojan.dorifel/msil",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "a33258f13c44f51ff137c5ff5fe45c9f5bf15d2da85ecd5675a7476cdb23346a",
+    "found": true,
+    "malicious": 34,
+    "suspicious": 0,
+    "undetected": 32,
+    "label": "trojan.msil/yomal",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "272ecfb0fa545ccb696732d0c7404f95b9783e2647604e1636fc3fa83f4c1b5e",
+    "found": true,
+    "malicious": 6,
+    "suspicious": 0,
+    "undetected": 59,
+    "label": "trojan.expl",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "43c601fd7471d138c8d4324161e00bbd62515202974408785ef9085ae57582e9",
+    "found": true,
+    "malicious": 35,
+    "suspicious": 0,
+    "undetected": 35,
+    "label": "trojan.dorifel/msil",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "98e62653cc9b98d68696cfa5a04b2e371cf4ca18f7913e944e99188b020860fe",
+    "found": true,
+    "malicious": 40,
+    "suspicious": 0,
+    "undetected": 28,
+    "label": "trojan.yomal/cryp",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "c032477a7b63f71f65d4071383ba726b6e37c47b54f9bcbc186c8c426960f241",
+    "found": true,
+    "malicious": 9,
+    "suspicious": 0,
+    "undetected": 55,
+    "label": "trojan.mirai/iotbotnet",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "7a9de14b7333b2450fccf248b6cafc52ec03efd829899138ff0c058197dfab2c",
+    "found": true,
+    "malicious": 33,
+    "suspicious": 0,
+    "undetected": 37,
+    "label": "trojan.dorifel/msil",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "f109b1ba191e95ee5bd10d7556582aa9aa6214a914364839b5ad631e3bdaef56",
+    "found": true,
+    "malicious": 3,
+    "suspicious": 0,
+    "undetected": 62,
+    "label": "trojan.mirai/iotbotnet",
+    "threatfox_malware": "Unknown Loader"
+  },
+  {
+    "hash": "d7bbc5d4ef612db143ef9aece42ba239aa7362eb1544f39d007fdfdbfadac25b",
+    "found": true,
+    "malicious": 9,
+    "suspicious": 0,
+    "undetected": 56,
+    "label": "trojan.mirai/iotbotnet",
+    "threatfox_malware": "Unknown RAT"
+  },
+  {
+    "hash": "cfe0dbae2e7fe8efdc6ecbde3708e34c7dd1bb0e2a610e5f60f91abe85628cce",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 68,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "f9e055ed6a3f7068cb641b066da715f8c82634db12c450380d79643d9c82b226",
+    "found": true,
+    "malicious": 3,
+    "suspicious": 0,
+    "undetected": 69,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "3e7f8edcee912d9d2a2a0bc0093f8d7272ce72813a94de635c9ec004aa1376bc",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  }
+]
