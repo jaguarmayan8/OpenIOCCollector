@@ -1,0 +1,182 @@
+[
+  {
+    "hash": "1d64078ad632c7cf48f99b0449b41e7da6a4645ef5fe3d940255ee21acee53a9",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "5d155b2a7565496e80d19106031535f9081e9fbd9fa755113eff72758c161cf5",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "fc96fed0c0bed3300e05061152b26ab7a09da6d2646d21d482681e1467724a33",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "be6e0ff864bb7be1c15f8f38c4193e7212e70e7e9f343b87d4d362b0ff6baa35",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "3a1323319fb59d485db2db4c10696961ebfb77db1ce13865268fc36dda2f0449",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "8d01e55eff01996c502b59558163027b6cd4c605a4773c488cfdc223155fbede",
+    "found": false,
+    "malicious": 0,
+    "suspicious": 0,
+    "undetected": 0,
+    "label": "",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "ccd0bda5daf21352355c5ab6c33f292b0f76664315116b05c2fc09f67b26c7a8",
+    "found": true,
+    "malicious": 16,
+    "suspicious": 0,
+    "undetected": 48,
+    "label": "dropper.ag1612286/andr",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "fd623726007e3ba30a498017d39df644164cbe0a4ab0713f7014bbfb87c3a1bb",
+    "found": true,
+    "malicious": 2,
+    "suspicious": 0,
+    "undetected": 63,
+    "label": "banker.",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "162730e683e4e2cb7800e8ad0c8125beee54a889e03b941ab9c82c70097136ad",
+    "found": true,
+    "malicious": 43,
+    "suspicious": 0,
+    "undetected": 22,
+    "label": "trojan.mirai/miraidown",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "e06c6f98d2ef85698e61c99612d5fed010a19fe20687956df6a87e29474ddb96",
+    "found": true,
+    "malicious": 16,
+    "suspicious": 0,
+    "undetected": 48,
+    "label": "dropper.ag1612286/andr",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "4941281dc13c9275a407f2b4e4f073b02efa7a79af575d658b517949d97a18e4",
+    "found": true,
+    "malicious": 16,
+    "suspicious": 0,
+    "undetected": 43,
+    "label": "dropper.ag1612286/andr",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "95d00139c8941e2fae029647d8d76f6caa8f6d43e4471510dc6a5de721a15a6e",
+    "found": true,
+    "malicious": 16,
+    "suspicious": 0,
+    "undetected": 48,
+    "label": "dropper.ag1612286/andr",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "bf1e375d63a49aa4b42be12b4aa2eb4bf0d73b19ecd04233602024ee34862f39",
+    "found": true,
+    "malicious": 44,
+    "suspicious": 0,
+    "undetected": 21,
+    "label": "trojan.mirai/ddos",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "90a08a0365c388f58604e6164087e2450c5254725cc92443f174a3b68077790f",
+    "found": true,
+    "malicious": 35,
+    "suspicious": 0,
+    "undetected": 30,
+    "label": "trojan.mirai/gafgyt",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "6491076a4e9413380c3daaf25ba4f95a6bd876cc658be1048970709f90252c83",
+    "found": true,
+    "malicious": 23,
+    "suspicious": 0,
+    "undetected": 39,
+    "label": "downloader.mirai/bash",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "626ecec3f3277320949613871375010d410e6ce2909d85bc25d32fa22b971cb0",
+    "found": true,
+    "malicious": 36,
+    "suspicious": 0,
+    "undetected": 29,
+    "label": "trojan.mirai/ddos",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "64dbfe5cf05a03f32e4238ea8e368b6373f026c3300c418b8c475563b188b510",
+    "found": true,
+    "malicious": 41,
+    "suspicious": 0,
+    "undetected": 22,
+    "label": "trojan.mirai/ddos",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "74605066ddb5bb9eb2931063b93335407bf455530b51f225c1dd818f674bd02b",
+    "found": true,
+    "malicious": 33,
+    "suspicious": 0,
+    "undetected": 31,
+    "label": "trojan.mirai/ddos",
+    "threatfox_malware": "Mirai"
+  },
+  {
+    "hash": "abf98327e1e81bdaea25caa7a0e7b6757f894246d1568c6b92fa78beef47b80a",
+    "found": true,
+    "malicious": 18,
+    "suspicious": 0,
+    "undetected": 44,
+    "label": "downloader.mirai/bash",
+    "threatfox_malware": "Unknown malware"
+  },
+  {
+    "hash": "d1718d7fc0afa382e9c299d1bf1ac9323f4fd72dc48f2a2bbb1c0f0c0f5c8b67",
+    "found": true,
+    "malicious": 43,
+    "suspicious": 0,
+    "undetected": 22,
+    "label": "trojan.mirai/ddos",
+    "threatfox_malware": "Mirai"
+  }
+]

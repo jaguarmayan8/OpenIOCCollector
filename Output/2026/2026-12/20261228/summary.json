@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-28T13:30:47+00:00",
+  "run_label": "2026-12-28 13:30",
+  "feeds": [
+    {
+      "name": "ssl_blacklist.csv",
+      "ok": true,
+      "detail": "840.1 KB | ~11413 entries",
+      "iocs": 11413
+    },
+    {
+      "name": "feodo_tracker.txt",
+      "ok": false,
+      "detail": "Empty (0.6 KB) - this may be expected",
+      "iocs": 0
+    },
+    {
+      "name": "top_malicious.txt",
+      "ok": true,
+      "detail": "2440.5 KB | ~153868 entries",
+      "iocs": 153868
+    },
+    {
+      "name": "urlhaus.csv",
+      "ok": false,
+      "detail": "Error - ('Connection broken: IncompleteRead(33062912 bytes read, 43702032 more expected)', IncompleteRead(33062912 bytes read, 43702032 more expected))",
+      "iocs": 0
+    },
+    {
+      "name": "threatfox_recent.json",
+      "ok": true,
+      "detail": "10728.5 KB | ~13624 entries",
+      "iocs": 13624
+    },
+    {
+      "name": "malwarebazaar_recent.json",
+      "ok": true,
+      "detail": "136.2 KB | ~100 entries",
+      "iocs": 100
+    }
+  ],
+  "feeds_with_data": 4,
+  "feeds_total": 6,
+  "raw_entries": 179005
+}
