@@ -58,7 +58,7 @@ USER_AGENT = "OpenIOCCollector/2.0 (home-lab threat intel collector)"
 # variants (full dump, active sites only, past-30-days; CSV and JSON) -
 # check the exact file names listed there if you want a different slice.
 URLHAUS_EXPORT_FILE = "recent.csv"
-
+URLHAUS_ATTEMPTS = 3
 # ThreatFox get_iocs: number of days to filter IOCs by first_seen.
 # API allows Min 1, Max 7. (The old /export/json/recent/ file covered the
 # most recent window; 7 days keeps the hash/domain pipeline well fed.)
@@ -138,13 +138,26 @@ def fetch_urlhaus(session: requests.Session, path: Path, auth_key: str):
     auth works), so avoid logging the full URL.
     """
     url = f"https://urlhaus-api.abuse.ch/v2/files/exports/{auth_key}/{URLHAUS_EXPORT_FILE}"
-    r = session.get(url, timeout=REQUEST_TIMEOUT)
-    r.raise_for_status()
-    path.write_bytes(r.content)
+    content = None
+    last_err = None
+    for attempt in range(1, URLHAUS_ATTEMPTS + 1):
+        try:
+            with session.get(url, timeout=REQUEST_TIMEOUT, stream=True) as r:
+                r.raise_for_status()
+                body = b"".join(r.iter_content(chunk_size=1 << 20))
+            content = body
+            break
+        except Exception as e:
+            last_err = str(e).replace(auth_key, "<KEY>")
+            if attempt < URLHAUS_ATTEMPTS:
+                time.sleep(10 * attempt)
+    if content is None:
+        raise RuntimeError(f"URLhaus download failed after {URLHAUS_ATTEMPTS} attempts: {last_err}")
+    path.write_bytes(content)
 
     # Parse the CSV properly instead of counting raw lines: skip comment
     # lines, the header row, and blank lines.
-    text = r.content.decode("utf-8", errors="ignore")
+    text = content.decode("utf-8", errors="ignore")
     rows = 0
     reader = csv.reader(
         line for line in text.splitlines() if line.strip() and not line.startswith("#")
