@@ -1,0 +1,16 @@
+<group name="syslog,sshd,threat_intel,medium_ip_trial,">
+  <rule id="99921" level="6">
+    <if_sid>5715</if_sid>
+    <list field="srcip" lookup="match_key">etc/lists/malicious-ips-medium</list>
+    <description>sshd: Authentication succeeded from a medium-confidence malicious IP $(srcip).</description>
+    <group>authentication_success,</group>
+  </rule>
+</group>
+
+<group name="web,accesslog,threat_intel,medium_ip_trial,">
+  <rule id="99922" level="6">
+    <if_sid>31103, 31104, 31105, 31106, 31109, 31164, 31165, 31170, 31171</if_sid>
+    <list field="srcip" lookup="match_key">etc/lists/malicious-ips-medium</list>
+    <description>Common web attack from medium-confidence malicious IP $(srcip).</description>
+  </rule>
+</group>

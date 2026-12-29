@@ -19,7 +19,7 @@ on_exit() {
 }
 trap on_exit EXIT
 
-FILES="malicious-ips-high.txt malicious-domains.txt malicious-hashes.txt"
+FILES="malicious-ips-high.txt malicious-domains.txt malicious-hashes.txt malicious-ips-medium.txt"
 
 for f in $FILES checksums.sha256; do
   curl -fsSL --max-time 120 -o "$STAGE/$f" "$REPO_RAW/$f"
@@ -37,7 +37,8 @@ changed=0
 
 for pair in "malicious-ips-high.txt:malicious-ips.txt" \
             "malicious-domains.txt:malicious-domains.txt" \
-            "malicious-hashes.txt:malicious-hashes.txt"; do
+            "malicious-hashes.txt:malicious-hashes.txt" \
+            "malicious-ips-medium.txt:malicious-ips-medium.txt"; do
   src=${pair%%:*}; dst=/root/${pair##*:}
   new=$(wc -l < "$src"); old=$( [ -f "$dst" ] && wc -l < "$dst" || echo 0 )
   [ "$old" -lt 100 ] || [ "$new" -ge $((old/2)) ] || { echo "$src shrank: $old -> $new"; exit 1; }
@@ -58,11 +59,13 @@ h() { sha256sum "$1" | cut -d' ' -f1; }
   echo "$(h malicious-ips-high.txt)  malicious-ips.txt"
   echo "$(h malicious-domains.txt)  malicious-domains.txt"
   echo "$(h malicious-hashes.txt)  malicious-hashes.txt"
+  echo "$(h malicious-ips-medium.txt)  malicious-ips-medium.txt"
 } > /root/checksums.sha256
 
 cp malicious-ips-high.txt /root/malicious-ips.txt
 cp malicious-domains.txt  /root/malicious-domains.txt
 cp malicious-hashes.txt   /root/malicious-hashes.txt
+cp malicious-ips-medium.txt /root/malicious-ips-medium.txt
 /usr/local/bin/update-malicious-ips.sh
 
 rm -f "$PENDING"
