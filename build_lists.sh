@@ -199,6 +199,7 @@ check_list "malicious-hashes"   malicious-hashes.txt
 if [ -f malicious-ips-high.txt ]; then
   check_list "malicious-ips-high" malicious-ips-high.txt
 fi
+[ -f malicious-ips-medium.txt ] && check_list "malicious-ips-medium" malicious-ips-medium.txt
 
 echo "=== VirusTotal enrichment ==="
 python3 vt_enrich.py
@@ -219,6 +220,7 @@ echo "=== Generating checksums (for the Wazuh puller) ==="
 # anything modified between GitHub and the manager is rejected.
 LISTS="malicious-ips.txt malicious-domains.txt malicious-hashes.txt"
 [ -f malicious-ips-high.txt ] && LISTS="$LISTS malicious-ips-high.txt"
+[ -f malicious-ips-medium.txt ] && LISTS="$LISTS malicious-ips-medium.txt"
 # shellcheck disable=SC2086
 sha256sum $LISTS > checksums.sha256
 cat checksums.sha256
